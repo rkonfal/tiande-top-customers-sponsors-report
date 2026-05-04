@@ -1,0 +1,4347 @@
+{
+  "generatedAt": "2026-05-04T08:45:19.626768+02:00",
+  "assumptions": {
+    "topCustomersWindow": {
+      "from": "2025-04-29T08:52:44.311965+02:00",
+      "to": "2026-04-29T08:52:44.311965+02:00"
+    },
+    "sponsorRegistrationsWindowRecentDays": 30,
+    "sponsorRegistrationsSource": "WPJ users.dateRegistered + users.data.sponsorID"
+  },
+  "topCustomers": [
+    {
+      "customerKey": "fallback:maloobchodní prodej",
+      "label": "Maloobchodní prodej",
+      "email": "",
+      "firm": "",
+      "person": "Maloobchodní prodej",
+      "city": "",
+      "ico": "",
+      "orders": 714,
+      "revenueWithVat": 1462299.0,
+      "lastOrderAt": "2026-04-28T18:15:51+02:00",
+      "rank": 1,
+      "averageOrderValue": 2048.04
+    },
+    {
+      "customerKey": "ico:05551323",
+      "label": "FAKAR s.r.o. (Iveta Farmačková)",
+      "email": "info@energieprirody.cz",
+      "firm": "FAKAR s.r.o.",
+      "person": "Iveta Farmačková",
+      "city": "Brno 2",
+      "ico": "05551323",
+      "orders": 175,
+      "revenueWithVat": 550786.0,
+      "lastOrderAt": "2026-04-29T08:33:07+02:00",
+      "rank": 2,
+      "averageOrderValue": 3147.35
+    },
+    {
+      "customerKey": "email:adamcechner@gmail.com",
+      "label": "Adam Cechner PRODEJ",
+      "email": "adamcechner@gmail.com",
+      "firm": "",
+      "person": "Adam Cechner PRODEJ",
+      "city": "",
+      "ico": "",
+      "orders": 118,
+      "revenueWithVat": 315670.0,
+      "lastOrderAt": "2026-04-28T18:37:02+02:00",
+      "rank": 3,
+      "averageOrderValue": 2675.17
+    },
+    {
+      "customerKey": "ico:63933357",
+      "label": "Vendula Scheichlová (Vendula Scheichlová)",
+      "email": "mgr.vendulascheichlova@seznam.cz",
+      "firm": "Vendula Scheichlová",
+      "person": "Vendula Scheichlová",
+      "city": "Litvínovice",
+      "ico": "63933357",
+      "orders": 66,
+      "revenueWithVat": 217727.0,
+      "lastOrderAt": "2026-04-19T22:31:49+02:00",
+      "rank": 4,
+      "averageOrderValue": 3298.89
+    },
+    {
+      "customerKey": "ico:07952759",
+      "label": "KidPro Toys s.r.o. (Eva Domorádová)",
+      "email": "domoradova@kidpro.cz",
+      "firm": "KidPro Toys s.r.o.",
+      "person": "Eva Domorádová",
+      "city": "Praha",
+      "ico": "07952759",
+      "orders": 75,
+      "revenueWithVat": 176137.0,
+      "lastOrderAt": "2026-04-27T07:34:54+02:00",
+      "rank": 5,
+      "averageOrderValue": 2348.49
+    },
+    {
+      "customerKey": "email:ivanakunes@seznam.cz",
+      "label": "Ivana Kunešová",
+      "email": "ivanakunes@seznam.cz",
+      "firm": "",
+      "person": "Ivana Kunešová",
+      "city": "Horažďovice",
+      "ico": "",
+      "orders": 156,
+      "revenueWithVat": 155016.55,
+      "lastOrderAt": "2026-04-28T15:05:36+02:00",
+      "rank": 6,
+      "averageOrderValue": 993.7
+    },
+    {
+      "customerKey": "email:nati.sz@email.cz",
+      "label": "Krystyna Kašubiaková",
+      "email": "nati.sz@email.cz",
+      "firm": "",
+      "person": "Krystyna Kašubiaková",
+      "city": "Třinec",
+      "ico": "",
+      "orders": 51,
+      "revenueWithVat": 144199.75,
+      "lastOrderAt": "2026-04-28T19:28:08+02:00",
+      "rank": 7,
+      "averageOrderValue": 2827.45
+    },
+    {
+      "customerKey": "ico:25026569",
+      "label": "Merry Lynch (Jan Churan)",
+      "email": "rivox@volny.cz",
+      "firm": "Merry Lynch",
+      "person": "Jan Churan",
+      "city": "Ústí nad Labem 1",
+      "ico": "25026569",
+      "orders": 25,
+      "revenueWithVat": 138718.0,
+      "lastOrderAt": "2026-04-28T12:13:22+02:00",
+      "rank": 8,
+      "averageOrderValue": 5548.72
+    },
+    {
+      "customerKey": "email:danka.pokorna1@seznam.cz",
+      "label": "Dana Pokorná",
+      "email": "danka.pokorna1@seznam.cz",
+      "firm": "",
+      "person": "Dana Pokorná",
+      "city": "Budětsko",
+      "ico": "",
+      "orders": 40,
+      "revenueWithVat": 127589.0,
+      "lastOrderAt": "2026-04-28T11:52:55+02:00",
+      "rank": 9,
+      "averageOrderValue": 3189.72
+    },
+    {
+      "customerKey": "ico:44797320",
+      "label": "SITEL, spol. s r.o. (Magda Doudová)",
+      "email": "mdoudova@seznam.cz",
+      "firm": "SITEL, spol. s r.o.",
+      "person": "Magda Doudová",
+      "city": "Praha 10 - Michle",
+      "ico": "44797320",
+      "orders": 1,
+      "revenueWithVat": 122780.0,
+      "lastOrderAt": "2025-11-26T11:57:47+01:00",
+      "rank": 10,
+      "averageOrderValue": 122780.0
+    },
+    {
+      "customerKey": "email:mfohlerova@centrum.cz",
+      "label": "Milada Fohlerová",
+      "email": "mfohlerova@centrum.cz",
+      "firm": "",
+      "person": "Milada Fohlerová",
+      "city": "Klášter Hradiště nad Jizerou",
+      "ico": "",
+      "orders": 45,
+      "revenueWithVat": 108144.0,
+      "lastOrderAt": "2026-04-23T17:13:05+02:00",
+      "rank": 11,
+      "averageOrderValue": 2403.2
+    },
+    {
+      "customerKey": "email:hromadkovamasha@centrum.cz",
+      "label": "Centrum sociálních služeb (Marie Hromadková)",
+      "email": "hromadkovamasha@centrum.cz",
+      "firm": "Centrum sociálních služeb",
+      "person": "Marie Hromadková",
+      "city": "Jindřichův Hradec 1",
+      "ico": "",
+      "orders": 63,
+      "revenueWithVat": 94739.0,
+      "lastOrderAt": "2026-04-26T21:37:10+02:00",
+      "rank": 12,
+      "averageOrderValue": 1503.79
+    },
+    {
+      "customerKey": "email:kocka33@seznam.cz",
+      "label": "Marcela Šperlová",
+      "email": "kocka33@seznam.cz",
+      "firm": "",
+      "person": "Marcela Šperlová",
+      "city": "Dobšice",
+      "ico": "",
+      "orders": 28,
+      "revenueWithVat": 91010.55,
+      "lastOrderAt": "2026-04-21T19:43:09+02:00",
+      "rank": 13,
+      "averageOrderValue": 3250.38
+    },
+    {
+      "customerKey": "email:kavinova.pavla@seznam.cz",
+      "label": "Pavla Kavinová",
+      "email": "kavinova.pavla@seznam.cz",
+      "firm": "",
+      "person": "Pavla Kavinová",
+      "city": "Nezbavětice",
+      "ico": "",
+      "orders": 59,
+      "revenueWithVat": 90561.3,
+      "lastOrderAt": "2026-04-23T11:06:01+02:00",
+      "rank": 14,
+      "averageOrderValue": 1534.94
+    },
+    {
+      "customerKey": "email:dana.schitkova@centrum.cz",
+      "label": "Dana Schitková",
+      "email": "dana.schitkova@centrum.cz",
+      "firm": "",
+      "person": "Dana Schitková",
+      "city": "Šumperk 1",
+      "ico": "",
+      "orders": 21,
+      "revenueWithVat": 90412.0,
+      "lastOrderAt": "2026-04-21T20:17:40+02:00",
+      "rank": 15,
+      "averageOrderValue": 4305.33
+    },
+    {
+      "customerKey": "email:dandy.25@seznam.cz",
+      "label": "Dana Grogerová",
+      "email": "dandy.25@seznam.cz",
+      "firm": "",
+      "person": "Dana Grogerová",
+      "city": "Milevsko 1",
+      "ico": "",
+      "orders": 20,
+      "revenueWithVat": 84645.3,
+      "lastOrderAt": "2026-04-12T10:43:49+02:00",
+      "rank": 16,
+      "averageOrderValue": 4232.26
+    },
+    {
+      "customerKey": "email:holkovaradka@seznam.cz",
+      "label": "Radka Tauerová",
+      "email": "holkovaradka@seznam.cz",
+      "firm": "",
+      "person": "Radka Tauerová",
+      "city": "Svitavy 2",
+      "ico": "",
+      "orders": 44,
+      "revenueWithVat": 84634.0,
+      "lastOrderAt": "2026-04-21T17:19:27+02:00",
+      "rank": 17,
+      "averageOrderValue": 1923.5
+    },
+    {
+      "customerKey": "email:j.kotasova@email.cz",
+      "label": "Jana Kotasová",
+      "email": "j.kotasova@email.cz",
+      "firm": "",
+      "person": "Jana Kotasová",
+      "city": "Havířov 1",
+      "ico": "",
+      "orders": 34,
+      "revenueWithVat": 84515.0,
+      "lastOrderAt": "2026-04-01T08:23:03+02:00",
+      "rank": 18,
+      "averageOrderValue": 2485.74
+    },
+    {
+      "customerKey": "email:brachova.jana@seznam.cz",
+      "label": "Jana Brachová",
+      "email": "brachova.jana@seznam.cz",
+      "firm": "",
+      "person": "Jana Brachová",
+      "city": "Cholina",
+      "ico": "",
+      "orders": 22,
+      "revenueWithVat": 83493.0,
+      "lastOrderAt": "2026-04-14T11:08:52+02:00",
+      "rank": 19,
+      "averageOrderValue": 3795.14
+    },
+    {
+      "customerKey": "email:ala.tumova@centrum.cz",
+      "label": "Alena Tůmová",
+      "email": "ala.tumova@centrum.cz",
+      "firm": "",
+      "person": "Alena Tůmová",
+      "city": "Jindřichův Hradec 1",
+      "ico": "",
+      "orders": 28,
+      "revenueWithVat": 83347.55,
+      "lastOrderAt": "2026-04-09T12:20:34+02:00",
+      "rank": 20,
+      "averageOrderValue": 2976.7
+    },
+    {
+      "customerKey": "email:frantisek.zpevak@seznam.cz",
+      "label": "Vendula Zpěváková",
+      "email": "frantisek.zpevak@seznam.cz",
+      "firm": "",
+      "person": "Vendula Zpěváková",
+      "city": "Bor",
+      "ico": "",
+      "orders": 28,
+      "revenueWithVat": 80976.0,
+      "lastOrderAt": "2026-01-11T21:30:01+01:00",
+      "rank": 21,
+      "averageOrderValue": 2892.0
+    },
+    {
+      "customerKey": "email:milka.novakova@seznam.cz",
+      "label": "Emílie Nováková",
+      "email": "milka.novakova@seznam.cz",
+      "firm": "",
+      "person": "Emílie Nováková",
+      "city": "Lechovice",
+      "ico": "",
+      "orders": 45,
+      "revenueWithVat": 80546.0,
+      "lastOrderAt": "2026-04-20T19:29:39+02:00",
+      "rank": 22,
+      "averageOrderValue": 1789.91
+    },
+    {
+      "customerKey": "email:maricek56@seznam.cz",
+      "label": "Marie Čekanová",
+      "email": "maricek56@seznam.cz",
+      "firm": "",
+      "person": "Marie Čekanová",
+      "city": "Olšany",
+      "ico": "",
+      "orders": 33,
+      "revenueWithVat": 79992.0,
+      "lastOrderAt": "2026-04-27T08:45:32+02:00",
+      "rank": 23,
+      "averageOrderValue": 2424.0
+    },
+    {
+      "customerKey": "email:boudnajarka@seznam.cz",
+      "label": "Jaroslava Boudná",
+      "email": "boudnajarka@seznam.cz",
+      "firm": "",
+      "person": "Jaroslava Boudná",
+      "city": "Ústí nad Labem Trmice",
+      "ico": "",
+      "orders": 38,
+      "revenueWithVat": 76580.05,
+      "lastOrderAt": "2026-04-19T19:21:27+02:00",
+      "rank": 24,
+      "averageOrderValue": 2015.26
+    },
+    {
+      "customerKey": "email:jarmila.kotaskova@seznam.cz",
+      "label": "Jarmila Kotásková",
+      "email": "jarmila.kotaskova@seznam.cz",
+      "firm": "",
+      "person": "Jarmila Kotásková",
+      "city": "Ratíškovice",
+      "ico": "",
+      "orders": 34,
+      "revenueWithVat": 76029.0,
+      "lastOrderAt": "2026-04-28T10:12:30+02:00",
+      "rank": 25,
+      "averageOrderValue": 2236.15
+    },
+    {
+      "customerKey": "email:veru.hrici@seznam.cz",
+      "label": "Veronika Hriciščuková",
+      "email": "veru.hrici@seznam.cz",
+      "firm": "",
+      "person": "Veronika Hriciščuková",
+      "city": "Terezín",
+      "ico": "",
+      "orders": 12,
+      "revenueWithVat": 74765.0,
+      "lastOrderAt": "2026-04-14T11:34:49+02:00",
+      "rank": 26,
+      "averageOrderValue": 6230.42
+    },
+    {
+      "customerKey": "email:andrea.svitakova@seznam.cz",
+      "label": "Andrea Svitáková",
+      "email": "andrea.svitakova@seznam.cz",
+      "firm": "",
+      "person": "Andrea Svitáková",
+      "city": "Benešov u Prahy",
+      "ico": "",
+      "orders": 55,
+      "revenueWithVat": 74390.85,
+      "lastOrderAt": "2026-04-15T11:31:59+02:00",
+      "rank": 27,
+      "averageOrderValue": 1352.56
+    },
+    {
+      "customerKey": "email:k.sabelova@seznam.cz",
+      "label": "Z-BOX (Kamila Sabelová)",
+      "email": "k.sabelova@seznam.cz",
+      "firm": "Z-BOX",
+      "person": "Kamila Sabelová",
+      "city": "Komorní Lhotka",
+      "ico": "",
+      "orders": 26,
+      "revenueWithVat": 74072.0,
+      "lastOrderAt": "2026-04-21T21:03:03+02:00",
+      "rank": 28,
+      "averageOrderValue": 2848.92
+    },
+    {
+      "customerKey": "email:adam.cechner@kralovstvi-tiande.cz",
+      "label": "Adam Cechner",
+      "email": "adam.cechner@kralovstvi-tiande.cz",
+      "firm": "",
+      "person": "Adam Cechner",
+      "city": "Litoměřice 1",
+      "ico": "",
+      "orders": 37,
+      "revenueWithVat": 73175.0,
+      "lastOrderAt": "2026-04-21T20:16:12+02:00",
+      "rank": 29,
+      "averageOrderValue": 1977.7
+    },
+    {
+      "customerKey": "email:hegrova.petra@seznam.cz",
+      "label": "Petra Hégrová",
+      "email": "hegrova.petra@seznam.cz",
+      "firm": "",
+      "person": "Petra Hégrová",
+      "city": "Nové Strašecí",
+      "ico": "",
+      "orders": 33,
+      "revenueWithVat": 72819.0,
+      "lastOrderAt": "2026-04-19T23:05:03+02:00",
+      "rank": 30,
+      "averageOrderValue": 2206.64
+    },
+    {
+      "customerKey": "email:zoeycreate@seznam.cz",
+      "label": "Pavlína Hovorková",
+      "email": "zoeycreate@seznam.cz",
+      "firm": "",
+      "person": "Pavlína Hovorková",
+      "city": "Velké Březno",
+      "ico": "",
+      "orders": 19,
+      "revenueWithVat": 72152.0,
+      "lastOrderAt": "2026-04-21T15:59:35+02:00",
+      "rank": 31,
+      "averageOrderValue": 3797.47
+    },
+    {
+      "customerKey": "email:zlata@recoma.cz",
+      "label": "Zlata Mihulová Růžičková",
+      "email": "zlata@recoma.cz",
+      "firm": "",
+      "person": "Zlata Mihulová Růžičková",
+      "city": "Drnovice u Lysic",
+      "ico": "",
+      "orders": 32,
+      "revenueWithVat": 71459.0,
+      "lastOrderAt": "2026-04-16T05:49:28+02:00",
+      "rank": 32,
+      "averageOrderValue": 2233.09
+    },
+    {
+      "customerKey": "email:lenka.lhotak@seznam.cz",
+      "label": "Lenka Lhotakova",
+      "email": "lenka.lhotak@seznam.cz",
+      "firm": "",
+      "person": "Lenka Lhotakova",
+      "city": "Polička",
+      "ico": "",
+      "orders": 32,
+      "revenueWithVat": 71205.7,
+      "lastOrderAt": "2026-04-14T14:03:26+02:00",
+      "rank": 33,
+      "averageOrderValue": 2225.18
+    },
+    {
+      "customerKey": "email:mrazkova73@seznam.cz",
+      "label": "Martina Mrázková",
+      "email": "mrazkova73@seznam.cz",
+      "firm": "",
+      "person": "Martina Mrázková",
+      "city": "Uherské Hradiště 6",
+      "ico": "",
+      "orders": 81,
+      "revenueWithVat": 70876.0,
+      "lastOrderAt": "2026-04-26T12:13:16+02:00",
+      "rank": 34,
+      "averageOrderValue": 875.01
+    },
+    {
+      "customerKey": "email:danielamertlikova@seznam.cz",
+      "label": "Daniela Mertlíková",
+      "email": "danielamertlikova@seznam.cz",
+      "firm": "",
+      "person": "Daniela Mertlíková",
+      "city": "Vrchlabí 1",
+      "ico": "",
+      "orders": 30,
+      "revenueWithVat": 70655.8,
+      "lastOrderAt": "2026-04-25T16:20:40+02:00",
+      "rank": 35,
+      "averageOrderValue": 2355.19
+    },
+    {
+      "customerKey": "email:fandakovam@seznam.cz",
+      "label": "Monika Fandáková",
+      "email": "fandakovam@seznam.cz",
+      "firm": "",
+      "person": "Monika Fandáková",
+      "city": "Písty",
+      "ico": "",
+      "orders": 37,
+      "revenueWithVat": 70307.0,
+      "lastOrderAt": "2026-04-28T19:39:25+02:00",
+      "rank": 36,
+      "averageOrderValue": 1900.19
+    },
+    {
+      "customerKey": "email:jaus1@seznam.cz",
+      "label": "Jaroslava Voleníková",
+      "email": "jaus1@seznam.cz",
+      "firm": "",
+      "person": "Jaroslava Voleníková",
+      "city": "Teplice 1",
+      "ico": "",
+      "orders": 22,
+      "revenueWithVat": 69208.0,
+      "lastOrderAt": "2026-04-26T19:18:02+02:00",
+      "rank": 37,
+      "averageOrderValue": 3145.82
+    },
+    {
+      "customerKey": "email:blankasekyrkova@seznam.cz",
+      "label": "Blanka Sekyrková",
+      "email": "blankasekyrkova@seznam.cz",
+      "firm": "",
+      "person": "Blanka Sekyrková",
+      "city": "Pardubice",
+      "ico": "",
+      "orders": 31,
+      "revenueWithVat": 68734.45,
+      "lastOrderAt": "2026-04-13T15:58:22+02:00",
+      "rank": 38,
+      "averageOrderValue": 2217.24
+    },
+    {
+      "customerKey": "email:h.misakova@seznam.cz",
+      "label": "Hana Mišáková",
+      "email": "h.misakova@seznam.cz",
+      "firm": "",
+      "person": "Hana Mišáková",
+      "city": "Moravská Třebová 1",
+      "ico": "",
+      "orders": 18,
+      "revenueWithVat": 68336.0,
+      "lastOrderAt": "2026-04-27T12:11:32+02:00",
+      "rank": 39,
+      "averageOrderValue": 3796.44
+    },
+    {
+      "customerKey": "email:zdenka.tomkova@email.cz",
+      "label": "Zdeňka Tomková",
+      "email": "zdenka.tomkova@email.cz",
+      "firm": "",
+      "person": "Zdeňka Tomková",
+      "city": "Praha 6 - Řepy",
+      "ico": "",
+      "orders": 24,
+      "revenueWithVat": 68264.0,
+      "lastOrderAt": "2026-04-14T19:13:43+02:00",
+      "rank": 40,
+      "averageOrderValue": 2844.33
+    },
+    {
+      "customerKey": "email:martina1tomsu@gmail.com",
+      "label": "Martina Tomšů",
+      "email": "martina1tomsu@gmail.com",
+      "firm": "",
+      "person": "Martina Tomšů",
+      "city": "Dolní Benešov",
+      "ico": "",
+      "orders": 29,
+      "revenueWithVat": 67189.0,
+      "lastOrderAt": "2026-04-27T09:56:09+02:00",
+      "rank": 41,
+      "averageOrderValue": 2316.86
+    },
+    {
+      "customerKey": "email:ludek.men@seznam.cz",
+      "label": "Luďek Mén",
+      "email": "ludek.men@seznam.cz",
+      "firm": "",
+      "person": "Luďek Mén",
+      "city": "Kladno",
+      "ico": "",
+      "orders": 12,
+      "revenueWithVat": 66896.0,
+      "lastOrderAt": "2026-04-27T21:47:35+02:00",
+      "rank": 42,
+      "averageOrderValue": 5574.67
+    },
+    {
+      "customerKey": "email:alena-hlubkova@seznam.cz",
+      "label": "Alena Hlubková",
+      "email": "alena-hlubkova@seznam.cz",
+      "firm": "",
+      "person": "Alena Hlubková",
+      "city": "Ostrava - Zábřeh",
+      "ico": "",
+      "orders": 20,
+      "revenueWithVat": 66636.0,
+      "lastOrderAt": "2026-04-07T10:21:31+02:00",
+      "rank": 43,
+      "averageOrderValue": 3331.8
+    },
+    {
+      "customerKey": "email:madla28@seznam.cz",
+      "label": "Marta Hrdličková",
+      "email": "madla28@seznam.cz",
+      "firm": "",
+      "person": "Marta Hrdličková",
+      "city": "Polná",
+      "ico": "",
+      "orders": 55,
+      "revenueWithVat": 66475.0,
+      "lastOrderAt": "2026-04-27T20:18:07+02:00",
+      "rank": 44,
+      "averageOrderValue": 1208.64
+    },
+    {
+      "customerKey": "email:nikyblaza@seznam.cz",
+      "label": "Veronika Porkátová",
+      "email": "nikyblaza@seznam.cz",
+      "firm": "",
+      "person": "Veronika Porkátová",
+      "city": "Vlašim",
+      "ico": "",
+      "orders": 21,
+      "revenueWithVat": 66056.0,
+      "lastOrderAt": "2026-04-25T08:50:48+02:00",
+      "rank": 45,
+      "averageOrderValue": 3145.52
+    },
+    {
+      "customerKey": "email:brezovskavendulka@seznam.cz",
+      "label": "Vendulka Březovská",
+      "email": "brezovskavendulka@seznam.cz",
+      "firm": "",
+      "person": "Vendulka Březovská",
+      "city": "Opava 5",
+      "ico": "",
+      "orders": 15,
+      "revenueWithVat": 65637.05,
+      "lastOrderAt": "2026-04-16T14:45:42+02:00",
+      "rank": 46,
+      "averageOrderValue": 4375.8
+    },
+    {
+      "customerKey": "email:kaca.cebulova@seznam.cz",
+      "label": "Kateřina Jandošová",
+      "email": "kaca.cebulova@seznam.cz",
+      "firm": "",
+      "person": "Kateřina Jandošová",
+      "city": "Praha 10 - Dubeč",
+      "ico": "",
+      "orders": 35,
+      "revenueWithVat": 65394.0,
+      "lastOrderAt": "2026-04-14T23:41:03+02:00",
+      "rank": 47,
+      "averageOrderValue": 1868.4
+    },
+    {
+      "customerKey": "email:misadankova75@seznam.cz",
+      "label": "Daňková Michaela",
+      "email": "misadankova75@seznam.cz",
+      "firm": "",
+      "person": "Daňková Michaela",
+      "city": "Lutopecny",
+      "ico": "",
+      "orders": 33,
+      "revenueWithVat": 65336.0,
+      "lastOrderAt": "2026-04-27T05:41:56+02:00",
+      "rank": 48,
+      "averageOrderValue": 1979.88
+    },
+    {
+      "customerKey": "email:pavla.76@email.cz",
+      "label": "Pavla Trejbalová",
+      "email": "pavla.76@email.cz",
+      "firm": "",
+      "person": "Pavla Trejbalová",
+      "city": "Šípy",
+      "ico": "",
+      "orders": 38,
+      "revenueWithVat": 64916.05,
+      "lastOrderAt": "2026-04-22T09:54:17+02:00",
+      "rank": 49,
+      "averageOrderValue": 1708.32
+    },
+    {
+      "customerKey": "email:jonakova.k@seznam.cz",
+      "label": "Karolína Musilová",
+      "email": "jonakova.k@seznam.cz",
+      "firm": "",
+      "person": "Karolína Musilová",
+      "city": "Brzkov",
+      "ico": "",
+      "orders": 32,
+      "revenueWithVat": 64697.0,
+      "lastOrderAt": "2026-04-16T09:53:52+02:00",
+      "rank": 50,
+      "averageOrderValue": 2021.78
+    }
+  ],
+  "topSponsorsAllTime": [
+    {
+      "sponsorID": "13650710",
+      "sponsorName": "Rudolf Konfal",
+      "sponsorEmail": "rkonfal.rk@gmail.com",
+      "sponsorTiandeID": "13650710",
+      "registrationsAllTime": 1505,
+      "registrationsLast30d": 37,
+      "lastRegistrationAt": "2026-04-30T14:25:26+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Bohumila Viskova",
+          "email": "bohumila1961@email.cz",
+          "registeredAt": "2023-01-22T06:00:00+01:00"
+        },
+        {
+          "name": "Jana Hrdinová",
+          "email": "janca.hrdinova@gmail.com",
+          "registeredAt": "2017-07-24T12:19:25+02:00"
+        },
+        {
+          "name": "Helena Obrtelova",
+          "email": "amanda49@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Petra Hejduková",
+          "email": "petra.hejdukova@centrum.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Edita Hubená",
+          "email": "editahubena@seznam.cz",
+          "registeredAt": "2021-07-27T08:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 1,
+      "rankLast30d": 1
+    },
+    {
+      "sponsorID": "13823879",
+      "sponsorName": "Michaela Krásová",
+      "sponsorEmail": "krasovamichaela178@gmail.com",
+      "sponsorTiandeID": "13823879",
+      "registrationsAllTime": 570,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2026-03-14T14:05:28+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Gabriela Zahradníková",
+          "email": "gzahradnikova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Michaela Čechová",
+          "email": "misa.cechova@centrum.cz",
+          "registeredAt": "2023-06-28T10:00:00+02:00"
+        },
+        {
+          "name": "Petra Hausdorfová",
+          "email": "petulihaus79@gmail.com",
+          "registeredAt": "2022-11-25T06:00:00+01:00"
+        },
+        {
+          "name": "Soňa Jirků",
+          "email": "sona.jirku@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Kamila Jílková",
+          "email": "Kamila.24@seznam.cz",
+          "registeredAt": "2021-07-19T02:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 2
+    },
+    {
+      "sponsorID": "15277943",
+      "sponsorName": "Denisa Horová",
+      "sponsorEmail": "denisa.horova.tiande@gmail.com",
+      "sponsorTiandeID": "15277943",
+      "registrationsAllTime": 569,
+      "registrationsLast30d": 5,
+      "lastRegistrationAt": "2026-04-21T11:24:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Jaroslava Fišerová",
+          "email": "jaroslavafiserova@atlas.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Radka Zbožínková",
+          "email": "zbozinkova.radka@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Renata Jančová",
+          "email": "RendaDav@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Eva Kianicová",
+          "email": "kianicovaeva@gmail.com",
+          "registeredAt": "2017-07-24T12:19:28+02:00"
+        },
+        {
+          "name": "Lenka Roušavá",
+          "email": "lenka.rousava@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 3,
+      "rankLast30d": 5
+    },
+    {
+      "sponsorID": "13243193",
+      "sponsorName": "Roman Kočí",
+      "sponsorEmail": "rklever@seznam.cz",
+      "sponsorTiandeID": "13243193",
+      "registrationsAllTime": 407,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2025-08-28T14:38:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Iveta Frömlová",
+          "email": "Iveta.Fromlova@seznam.cz",
+          "registeredAt": "2022-11-23T02:00:00+01:00"
+        },
+        {
+          "name": "Veronika Bělohoubková",
+          "email": "Belohoubkova.V@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Petra ROTHOVÁ",
+          "email": "Magnolie33@centrum.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Barbora Konečná",
+          "email": "obchod@trendyflorist.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Zdeňka Pechová",
+          "email": "pech.zdenka@gmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 4
+    },
+    {
+      "sponsorID": "13285739",
+      "sponsorName": "Iveta Houšťová",
+      "sponsorEmail": "houstova.iveta@seznam.cz",
+      "sponsorTiandeID": "13285739",
+      "registrationsAllTime": 406,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2026-02-27T11:17:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Dagmar Caletkova",
+          "email": "dadacal@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Monika Kukučková",
+          "email": "elenor.dorhain@gmail.com",
+          "registeredAt": "2022-08-25T06:00:00+02:00"
+        },
+        {
+          "name": "Romana Jeremiášova",
+          "email": "romisek1988@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Lucie Deglmannova",
+          "email": "lucie-vosicka@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jitka Tlustáková",
+          "email": "jtlustakova@centrum.cz",
+          "registeredAt": "2017-08-18T09:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 5
+    },
+    {
+      "sponsorID": "13256691",
+      "sponsorName": "Dana Přindová",
+      "sponsorEmail": "dana.prind@seznam.cz",
+      "sponsorTiandeID": "13256691",
+      "registrationsAllTime": 343,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2025-11-12T16:36:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Božena Javorská",
+          "email": "javorskab@seznam.cz",
+          "registeredAt": "2023-08-07T04:00:00+02:00"
+        },
+        {
+          "name": "Daniela Králová",
+          "email": "kbarron@seznam.cz",
+          "registeredAt": "2022-08-24T06:00:00+02:00"
+        },
+        {
+          "name": "Kateřina Wandlová",
+          "email": "katarina.w@centrum.cz",
+          "registeredAt": "2017-09-25T02:00:00+02:00"
+        },
+        {
+          "name": "Dana Bušková",
+          "email": "lubosbusek@seznam.cz",
+          "registeredAt": "2017-10-22T03:00:00+02:00"
+        },
+        {
+          "name": "Markéta Krásná",
+          "email": "marjan3@seznam.cz",
+          "registeredAt": "2021-10-15T10:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 6
+    },
+    {
+      "sponsorID": "13210459",
+      "sponsorName": "Natalie Szmeková",
+      "sponsorEmail": "nati.sz@email.cz",
+      "sponsorTiandeID": "13210459",
+      "registrationsAllTime": 336,
+      "registrationsLast30d": 7,
+      "lastRegistrationAt": "2026-04-30T09:17:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Hana Szmeková",
+          "email": "Hana.Szmekova@gmail.com",
+          "registeredAt": "2022-12-31T11:00:00+01:00"
+        },
+        {
+          "name": "Urszula Dyrdova",
+          "email": "k.urszula@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Radka Rucká",
+          "email": "radka.rucka@seznam.cz",
+          "registeredAt": "2017-08-18T09:00:00+02:00"
+        },
+        {
+          "name": "Ivana Hemzová",
+          "email": "hemzovaivana@seznam.cz",
+          "registeredAt": "2017-08-19T10:00:00+02:00"
+        },
+        {
+          "name": "Jiřina Macháčová",
+          "email": "jiruska2@seznam.cz",
+          "registeredAt": "2017-09-11T20:18:16+02:00"
+        }
+      ],
+      "rankAllTime": 7,
+      "rankLast30d": 4
+    },
+    {
+      "sponsorID": "13206161",
+      "sponsorName": "Jana Bařinková",
+      "sponsorEmail": "barinkova.jana@seznam.cz",
+      "sponsorTiandeID": "13206161",
+      "registrationsAllTime": 334,
+      "registrationsLast30d": 2,
+      "lastRegistrationAt": "2026-04-07T14:03:54+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Blanka Stibichova",
+          "email": "dommnich@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Věra Nesládková",
+          "email": "vera.nesladkova@seznam.cz",
+          "registeredAt": "2022-10-30T09:00:00+01:00"
+        },
+        {
+          "name": "Blanka Kučerová",
+          "email": "kucerova@compag.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Marcela Hussien",
+          "email": "muhli74@gmail.com",
+          "registeredAt": "2023-02-27T05:00:00+01:00"
+        },
+        {
+          "name": "Ilona Dohnalová",
+          "email": "dohnalkai@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 8,
+      "rankLast30d": 13
+    },
+    {
+      "sponsorID": "13222916",
+      "sponsorName": "Jiří Kolinek",
+      "sponsorEmail": "jirkajanakolinkova@seznam.cz",
+      "sponsorTiandeID": "13222916",
+      "registrationsAllTime": 280,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2024-02-12T11:00:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Žaneta Zieglerová",
+          "email": "zzieglerova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Marie Moraňová",
+          "email": "majka.133@hotmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jana Šusterová",
+          "email": "jana69@atlas.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Dagmar Kecliková",
+          "email": "dagmarkeclikova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Kamila Lajčáková",
+          "email": "kamila.lajcakova@gmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 9
+    },
+    {
+      "sponsorID": "13215183",
+      "sponsorName": "Monika Kantoříková",
+      "sponsorEmail": "m.kantorikova@seznam.cz",
+      "sponsorTiandeID": "13215183",
+      "registrationsAllTime": 267,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2026-03-23T09:41:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Dana Přindová",
+          "email": "dana.prind@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Vendula Přesličková",
+          "email": "preslickovaV@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Iveta Stranská",
+          "email": "i.stranska81@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Bohumila Kořínková",
+          "email": "kosmetika-boja@centrum.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Lenka Cepníková",
+          "email": "Len.kuncova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 10
+    },
+    {
+      "sponsorID": "13213690",
+      "sponsorName": "Michaela Sovíková",
+      "sponsorEmail": "misena007@seznam.cz",
+      "sponsorTiandeID": "13213690",
+      "registrationsAllTime": 254,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2024-02-27T13:16:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Jitka Něměčková",
+          "email": "jitulanemeckova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Kristýna Jiříčková",
+          "email": "jirickova.kristyna@seznam.cz",
+          "registeredAt": "2023-10-26T10:00:00+02:00"
+        },
+        {
+          "name": "Martin Ošťádal",
+          "email": "martin@ostadal.eu",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Miroslava Vojáčková",
+          "email": "vojackovamiroslava@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jana Mrozková",
+          "email": "timmea@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 11
+    },
+    {
+      "sponsorID": "13209843",
+      "sponsorName": "Jiřina Radová",
+      "sponsorEmail": "podnikani@jirinaradova.cz",
+      "sponsorTiandeID": "13209843",
+      "registrationsAllTime": 227,
+      "registrationsLast30d": 3,
+      "lastRegistrationAt": "2026-04-16T11:19:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Kateřina Štěpánková",
+          "email": "katerina.rihova.pardubice@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Petra Silpochova",
+          "email": "Petrasil@seznam.cz",
+          "registeredAt": "2023-08-20T10:00:00+02:00"
+        },
+        {
+          "name": "Irena Hrdá",
+          "email": "hrdaska@seznam.cz",
+          "registeredAt": "2017-07-24T12:19:34+02:00"
+        },
+        {
+          "name": "Svatava Krouparová",
+          "email": "svatava.krouparova@hotmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Dagmar Báčová",
+          "email": "damatopa@centrum.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 12,
+      "rankLast30d": 7
+    },
+    {
+      "sponsorID": "13147369",
+      "sponsorName": "Pavlína Macháčková",
+      "sponsorEmail": "tiandepavlina@email.cz",
+      "sponsorTiandeID": "13147369",
+      "registrationsAllTime": 222,
+      "registrationsLast30d": 2,
+      "lastRegistrationAt": "2026-04-19T18:44:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Martina Havlíková",
+          "email": "martinahrancikova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jana Hillová",
+          "email": "hillovajana@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Edita Kloparová",
+          "email": "ekloparova@gmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Ing. Markéta",
+          "email": "marketa.konecna@volny.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Petra Pospíšilová",
+          "email": "petulink@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 13,
+      "rankLast30d": 14
+    },
+    {
+      "sponsorID": "13528363",
+      "sponsorName": "Katarína Vargová",
+      "sponsorEmail": "Katytiande@gmail.com",
+      "sponsorTiandeID": "13528363",
+      "registrationsAllTime": 222,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2026-03-10T16:36:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Anna Dudášová",
+          "email": "andus1960@gmail.com",
+          "registeredAt": "2018-06-18T06:00:00+02:00"
+        },
+        {
+          "name": "Ružena Agocsová",
+          "email": "ruzenaagocsova@gmail.com",
+          "registeredAt": "2019-02-12T02:00:00+01:00"
+        },
+        {
+          "name": "Andrea Hajduková",
+          "email": "anda1212@gmail.com",
+          "registeredAt": "2019-02-15T02:00:00+01:00"
+        },
+        {
+          "name": "Viktoria Demeterova",
+          "email": "demeter.viktoria.sk@gmail.com",
+          "registeredAt": "2019-04-03T06:00:00+02:00"
+        },
+        {
+          "name": "Simona Mitrikova",
+          "email": "simi.mitrikova@gmail.com",
+          "registeredAt": "2020-02-11T02:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 14
+    },
+    {
+      "sponsorID": "13616698",
+      "sponsorName": "Romana Pazderová",
+      "sponsorEmail": "roomiceek@gmail.com",
+      "sponsorTiandeID": "13616698",
+      "registrationsAllTime": 218,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2024-11-27T21:05:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Gabriela Kaňková",
+          "email": "gabriela.kankova@seznam.cz",
+          "registeredAt": "2023-09-21T12:00:00+02:00"
+        },
+        {
+          "name": "Monika Bejčková",
+          "email": "monikab007@seznam.cz",
+          "registeredAt": "2017-07-24T12:19:32+02:00"
+        },
+        {
+          "name": "Eliška Caklová",
+          "email": "cakel@email.cz",
+          "registeredAt": "2023-10-23T03:00:00+02:00"
+        },
+        {
+          "name": "Marie Konášková",
+          "email": "majkakonaskova@seznam.cz",
+          "registeredAt": "2021-06-16T04:00:00+02:00"
+        },
+        {
+          "name": "Renáta Kačírková",
+          "email": "ren.dobrovskaa@seznam.cz",
+          "registeredAt": "2022-08-08T07:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 15
+    },
+    {
+      "sponsorID": "13336744",
+      "sponsorName": "Pavla Magyaričová",
+      "sponsorEmail": "Pavlakrajic@gmail.com",
+      "sponsorTiandeID": "13336744",
+      "registrationsAllTime": 207,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2026-01-11T12:05:24+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Jana Poskočilová",
+          "email": "kucianova@email.cz",
+          "registeredAt": "2018-01-21T07:00:00+01:00"
+        },
+        {
+          "name": "Petra Štofilova",
+          "email": "pstofilova@seznam.cz",
+          "registeredAt": "2018-01-30T04:00:00+01:00"
+        },
+        {
+          "name": "Marie Koláčková",
+          "email": "Kolackovamayuko@seznam.CZ",
+          "registeredAt": "2022-08-26T11:00:00+02:00"
+        },
+        {
+          "name": "Hana Smékalová",
+          "email": "hanka.smekalova@seznam.cz",
+          "registeredAt": "2018-02-04T09:00:00+01:00"
+        },
+        {
+          "name": "Diana Samuri",
+          "email": "dianasamuri2@gmail.com",
+          "registeredAt": "2018-02-04T09:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 16
+    },
+    {
+      "sponsorID": "13400550",
+      "sponsorName": "Alena Mikulášková",
+      "sponsorEmail": "alena.24@seznam.cz",
+      "sponsorTiandeID": "13400550",
+      "registrationsAllTime": 206,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-07T14:02:57+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Alžběta Štěpánová",
+          "email": "alzbetastepanova@gmail.com",
+          "registeredAt": "2021-10-21T09:00:00+02:00"
+        },
+        {
+          "name": "Lucie Raschová",
+          "email": "Lucille7@centrum.cz",
+          "registeredAt": "2017-10-26T21:46:02+02:00"
+        },
+        {
+          "name": "Marečková Hana",
+          "email": "kvetinkahanicka@seznam.cz",
+          "registeredAt": "2017-11-07T09:37:11+01:00"
+        },
+        {
+          "name": "Gabriela Wiesnetová",
+          "email": "xgabca.v@seznam.cz",
+          "registeredAt": "2022-03-24T04:00:00+01:00"
+        },
+        {
+          "name": "Adéla Tauerová",
+          "email": "Knopfova.A@seznam.cz",
+          "registeredAt": "2018-02-01T07:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 17,
+      "rankLast30d": 21
+    },
+    {
+      "sponsorID": "13402931",
+      "sponsorName": "Šárka Knesplová",
+      "sponsorEmail": "knesplova.sarka@email.cz",
+      "sponsorTiandeID": "13402931",
+      "registrationsAllTime": 204,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2025-12-30T11:31:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Eliška",
+          "email": "eli.fialova@email.cz",
+          "registeredAt": "2022-09-18T01:00:00+02:00"
+        },
+        {
+          "name": "Simona Řitičková",
+          "email": "srdickosimonka@seznam.cz",
+          "registeredAt": "2022-10-04T03:00:00+02:00"
+        },
+        {
+          "name": "Andre Kendíková",
+          "email": "ajinek81@seznam.cz",
+          "registeredAt": "2022-12-06T05:00:00+01:00"
+        },
+        {
+          "name": "iveta loubová",
+          "email": "vecinamimi@seznam.cz",
+          "registeredAt": "2022-12-21T08:00:00+01:00"
+        },
+        {
+          "name": "Jitka Suchomelová",
+          "email": "jitka.suchomelova@centrum.cz",
+          "registeredAt": "2018-02-17T03:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 18
+    },
+    {
+      "sponsorID": "6931685",
+      "sponsorName": "Simona Žáková",
+      "sponsorEmail": "simona.zakova@email.cz",
+      "sponsorTiandeID": "6931685",
+      "registrationsAllTime": 203,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2025-01-07T17:50:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Leona Ochodnická",
+          "email": "ochodnickova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Veronika Hriciščuková",
+          "email": "veru.hrici@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Lenka Pokladníková",
+          "email": "L.p.info@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Věra Smolíková",
+          "email": "v.e.r.a.66@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Markéta Úlehlová",
+          "email": "Marketaul@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 19
+    },
+    {
+      "sponsorID": "13226041",
+      "sponsorName": "Jana Hanzlíková",
+      "sponsorEmail": "j.pauliova@seznam.cz",
+      "sponsorTiandeID": "13226041",
+      "registrationsAllTime": 198,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2024-11-21T20:10:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Pavlína Csernáková",
+          "email": "csernakova.pavlina@email.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Zuzana Mikotová",
+          "email": "zuzana_mikotova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Lenka Košťálová",
+          "email": "Lkostalova@atlas.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jana Kotrbová",
+          "email": "kotrbova.jane@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Petra Koutníková",
+          "email": "p.koutnikova@email.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 20
+    },
+    {
+      "sponsorID": "13182252",
+      "sponsorName": "Marie Krupková",
+      "sponsorEmail": "marie@krupci.cz",
+      "sponsorTiandeID": "13182252",
+      "registrationsAllTime": 197,
+      "registrationsLast30d": 3,
+      "lastRegistrationAt": "2026-04-15T10:44:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Lenka Šimíčková",
+          "email": "simickova17@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jana Michálková",
+          "email": "janicamichalkova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Karolína Pivková",
+          "email": "karolinapivkova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Anna Grmelová",
+          "email": "grmelka@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jiřina Feixová",
+          "email": "jirinka.feixova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 21,
+      "rankLast30d": 8
+    },
+    {
+      "sponsorID": "13377219",
+      "sponsorName": "Petra Pálková",
+      "sponsorEmail": "petra.palka@seznam.cz",
+      "sponsorTiandeID": "13377219",
+      "registrationsAllTime": 192,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2026-03-09T21:28:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Vladislava Šímová",
+          "email": "simova.v@email.cz",
+          "registeredAt": "2017-07-24T12:19:26+02:00"
+        },
+        {
+          "name": "Marie Johanovská",
+          "email": "Marie.basova@seznam.cz",
+          "registeredAt": "2023-02-08T09:00:00+01:00"
+        },
+        {
+          "name": "Lucie Balounová",
+          "email": "luciebalounova@centrum.cz",
+          "registeredAt": "2023-03-10T07:00:00+01:00"
+        },
+        {
+          "name": "Lucie Applová",
+          "email": "applovalucie@gmail.com",
+          "registeredAt": "2019-07-28T10:00:00+02:00"
+        },
+        {
+          "name": "Lucie Řiháková",
+          "email": "lucierihakova@email.cz",
+          "registeredAt": "2022-12-20T03:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 22
+    },
+    {
+      "sponsorID": "13065787",
+      "sponsorName": "Andrea Svitáková",
+      "sponsorEmail": "andrea.svitakova@seznam.cz",
+      "sponsorTiandeID": "13065787",
+      "registrationsAllTime": 181,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-16T17:07:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Gabriela Smolová",
+          "email": "g.smolova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Zdeňka Matoušková",
+          "email": "siluetabenesov@email.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Ilona Hlúchová",
+          "email": "ilona.hluchova@gmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Renata Martínková",
+          "email": "r.martinkova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Zdeňka Šetková",
+          "email": "zdenka.log@tiscali.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 23,
+      "rankLast30d": 22
+    },
+    {
+      "sponsorID": "13728494",
+      "sponsorName": "Jana Jakoubková",
+      "sponsorEmail": "jana.jakoubkova@gmail.com",
+      "sponsorTiandeID": "13728494",
+      "registrationsAllTime": 179,
+      "registrationsLast30d": 10,
+      "lastRegistrationAt": "2026-04-24T11:45:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Iva Nevyjelová",
+          "email": "ivusks@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jana Bajerová",
+          "email": "bajerovajana@seznam.cz",
+          "registeredAt": "2023-01-09T12:00:00+01:00"
+        },
+        {
+          "name": "Jolana Slámová",
+          "email": "jola1234@seznam.cz",
+          "registeredAt": "2023-10-27T11:00:00+02:00"
+        },
+        {
+          "name": "Irena Sovová",
+          "email": "isovova@volny.cz",
+          "registeredAt": "2023-01-11T09:00:00+01:00"
+        },
+        {
+          "name": "Růžena Divišová",
+          "email": "diviska.ruzenka@seznam.cz",
+          "registeredAt": "2022-08-14T10:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 24,
+      "rankLast30d": 3
+    },
+    {
+      "sponsorID": "13223899",
+      "sponsorName": "Michaela Holinská",
+      "sponsorEmail": "mholinska@seznam.cz",
+      "sponsorTiandeID": "13223899",
+      "registrationsAllTime": 179,
+      "registrationsLast30d": 2,
+      "lastRegistrationAt": "2026-04-22T18:46:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Ivana Valachová",
+          "email": "ivana@ivanavalachov.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Eva Lněničková",
+          "email": "EvaLnenickova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Iveta Vejmělková",
+          "email": "ivevej@seznam.cz",
+          "registeredAt": "2021-09-06T11:00:00+02:00"
+        },
+        {
+          "name": "Petra Bustová",
+          "email": "peta.bustova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Radka Janatová",
+          "email": "radka.janatova@seznam.cz",
+          "registeredAt": "2017-07-24T12:19:36+02:00"
+        }
+      ],
+      "rankAllTime": 25,
+      "rankLast30d": 15
+    },
+    {
+      "sponsorID": "13357365",
+      "sponsorName": "Jarmila Kaňová",
+      "sponsorEmail": "kanova.j@email.cz",
+      "sponsorTiandeID": "13357365",
+      "registrationsAllTime": 178,
+      "registrationsLast30d": 4,
+      "lastRegistrationAt": "2026-04-28T19:59:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Dominika Večerková",
+          "email": "D.kallerova@seznam.cz",
+          "registeredAt": "2023-01-23T11:00:00+01:00"
+        },
+        {
+          "name": "Magda Tomečková",
+          "email": "Baladynka@seznam.cz",
+          "registeredAt": "2017-12-06T09:00:00+01:00"
+        },
+        {
+          "name": "Simona Brodova",
+          "email": "sisa.nem@seznam.cz",
+          "registeredAt": "2017-12-12T10:00:00+01:00"
+        },
+        {
+          "name": "Jitka Brabencová",
+          "email": "jitka.brabencova@respect.cz",
+          "registeredAt": "2017-12-14T10:00:00+01:00"
+        },
+        {
+          "name": "Marcela Dorová",
+          "email": "MDorova@seznam.cz",
+          "registeredAt": "2018-01-20T08:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 26,
+      "rankLast30d": 6
+    },
+    {
+      "sponsorID": "13103253",
+      "sponsorName": "Monika Nevečeřalová",
+      "sponsorEmail": "monikatiande1970@gmail.com",
+      "sponsorTiandeID": "13103253",
+      "registrationsAllTime": 174,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-07T14:00:32+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Ivana Tichovská",
+          "email": "gearzy@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Monika Čížová",
+          "email": "strelka2005@seznam.cz",
+          "registeredAt": "2023-03-13T05:00:00+01:00"
+        },
+        {
+          "name": "Hana Domesová",
+          "email": "hanaka.d@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Marcela Formánková",
+          "email": "celaformicka@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jana Goldmannová",
+          "email": "goldici@email.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 27,
+      "rankLast30d": 23
+    },
+    {
+      "sponsorID": "13210433",
+      "sponsorName": "Lenka Zelinová",
+      "sponsorEmail": "zelinova.lenka@seznam.cz",
+      "sponsorTiandeID": "13210433",
+      "registrationsAllTime": 166,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2025-04-08T09:42:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Monika Kozubková",
+          "email": "m.ledwonova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Anna Paclová",
+          "email": "dudul@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Lenka Kadečková",
+          "email": "lanisa@tiscali.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Pavlina Parvoničová",
+          "email": "pavlina.parvonicova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jitka Holická",
+          "email": "j.holicka@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 28
+    },
+    {
+      "sponsorID": "13142795",
+      "sponsorName": "Gabriela Novotná",
+      "sponsorEmail": "gabriela_blazkova@centrum.cz",
+      "sponsorTiandeID": "13142795",
+      "registrationsAllTime": 164,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2026-03-10T15:18:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Adela Blazkova",
+          "email": "Adela.Blazkova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Eva Šimůnková",
+          "email": "s.a.r.a.a.a.ch@seznam.cz",
+          "registeredAt": "2023-06-14T08:00:00+02:00"
+        },
+        {
+          "name": "Martina Zadražilová",
+          "email": "Martisko01@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Dagmar Zadinová",
+          "email": "Dasa23@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Petra Kuřátková",
+          "email": "kuratkovapetra@seznam.cz",
+          "registeredAt": "2017-07-24T12:19:30+02:00"
+        }
+      ],
+      "rankAllTime": 29
+    },
+    {
+      "sponsorID": "13249874",
+      "sponsorName": "Marta Neumannová",
+      "sponsorEmail": "m.neumannova@centrum.cz",
+      "sponsorTiandeID": "13249874",
+      "registrationsAllTime": 159,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-22T15:03:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Ivana Nožková",
+          "email": "nozkovai@seznam.cz",
+          "registeredAt": "2017-07-24T12:19:26+02:00"
+        },
+        {
+          "name": "Lucie Nová",
+          "email": "luckasynkova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Anna Toužimská",
+          "email": "brichackova.anicka@gmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jan Cmunt",
+          "email": "jancmunt@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Zdenka Lodková",
+          "email": "zx100@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 30,
+      "rankLast30d": 24
+    },
+    {
+      "sponsorID": "13721270",
+      "sponsorName": "Eliška Hadincová",
+      "sponsorEmail": "Eliska.tiande@gmail.com",
+      "sponsorTiandeID": "13721270",
+      "registrationsAllTime": 148,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2024-11-08T18:41:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Ladislava Hynštová",
+          "email": "l.hynstova@seznam.cz",
+          "registeredAt": "2023-03-16T01:00:00+01:00"
+        },
+        {
+          "name": "Olga Pohlídalová",
+          "email": "wanda16@seznam.cz",
+          "registeredAt": "2023-02-28T12:00:00+01:00"
+        },
+        {
+          "name": "Lenka Bursová",
+          "email": "bursova.leny@seznam.cz",
+          "registeredAt": "2023-01-03T02:00:00+01:00"
+        },
+        {
+          "name": "Libuše Vlačihová",
+          "email": "j.serif@seznam.cz",
+          "registeredAt": "2022-05-04T07:00:00+02:00"
+        },
+        {
+          "name": "Naděžda Rabová",
+          "email": "nadezdarabova@seznam.cz",
+          "registeredAt": "2023-01-06T03:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 31
+    },
+    {
+      "sponsorID": "13319892",
+      "sponsorName": "Hana Křížová",
+      "sponsorEmail": "hannycross@gmail.com",
+      "sponsorTiandeID": "13319892",
+      "registrationsAllTime": 147,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2025-10-20T15:02:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Tereza Křížová",
+          "email": "terezacross@seznam.cz",
+          "registeredAt": "2017-08-31T09:00:00+02:00"
+        },
+        {
+          "name": "Hannelore Vorlová",
+          "email": "vorlova.hana@seznam.cz",
+          "registeredAt": "2017-09-08T11:00:00+02:00"
+        },
+        {
+          "name": "Hana Flachova",
+          "email": "Hana.Flachova@seznam.cz",
+          "registeredAt": "2022-11-10T11:00:00+01:00"
+        },
+        {
+          "name": "Iva Šafránková",
+          "email": "vlasakovaiva@seznam.cz",
+          "registeredAt": "2023-06-25T06:00:00+02:00"
+        },
+        {
+          "name": "Alena Mechlová",
+          "email": "mechlova.a@seznam.cz",
+          "registeredAt": "2017-11-15T11:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 32
+    },
+    {
+      "sponsorID": "13239659",
+      "sponsorName": "Silvie Lehečková",
+      "sponsorEmail": "sisicaso@gmail.com",
+      "sponsorTiandeID": "13239659",
+      "registrationsAllTime": 145,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2026-03-15T14:59:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Olga Čelková",
+          "email": "olga.celkova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Petra Nekolná",
+          "email": "7.Petulka@seznam.cz",
+          "registeredAt": "2017-07-24T12:19:38+02:00"
+        },
+        {
+          "name": "Milena Adlerova",
+          "email": "adlerova108@gmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Lucie Danková",
+          "email": "dankovalucie@seznam.cz",
+          "registeredAt": "2022-06-11T10:00:00+02:00"
+        },
+        {
+          "name": "Šárka kramperova",
+          "email": "sarka.kramperova@seznam.cz",
+          "registeredAt": "2021-08-15T07:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 33
+    },
+    {
+      "sponsorID": "13621271",
+      "sponsorName": "Markéta Vysoká",
+      "sponsorEmail": "vysoka.marketa1@gmail.com",
+      "sponsorTiandeID": "13621271",
+      "registrationsAllTime": 144,
+      "registrationsLast30d": 11,
+      "lastRegistrationAt": "2026-04-29T14:01:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Miroslava Mazzoliniová",
+          "email": "m.mazzolini1@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jindra Síkorová",
+          "email": "SikorovaJindra@seznam.cz",
+          "registeredAt": "2018-02-19T08:00:00+01:00"
+        },
+        {
+          "name": "Václava šušnjarová",
+          "email": "vendulasusnjarova@seznam.cz",
+          "registeredAt": "2018-03-17T14:12:47+01:00"
+        },
+        {
+          "name": "Jindřiška Fialová",
+          "email": "jindrisinka.fialova@seznam.cz",
+          "registeredAt": "2018-04-04T19:23:53+02:00"
+        },
+        {
+          "name": "Jana Augustinova",
+          "email": "augu.jana@gmail.com",
+          "registeredAt": "2018-06-20T05:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 34,
+      "rankLast30d": 2
+    },
+    {
+      "sponsorID": "13780181",
+      "sponsorName": "Hana Netoličková",
+      "sponsorEmail": "netolickovah@gmail.com",
+      "sponsorTiandeID": "13780181",
+      "registrationsAllTime": 142,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2026-03-10T15:11:55+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Květa Škodová",
+          "email": "skodova.kveta@seznam.cz",
+          "registeredAt": "2018-01-05T09:57:02+01:00"
+        },
+        {
+          "name": "Lenka Hofmanová",
+          "email": "lenny.lorencova@gmail.com",
+          "registeredAt": "2018-02-25T08:00:00+01:00"
+        },
+        {
+          "name": "Zdeňka Lukšíková",
+          "email": "zdenka.luksikova@gmail.com",
+          "registeredAt": "2022-12-03T07:00:00+01:00"
+        },
+        {
+          "name": "Alena Pudil",
+          "email": "alena.najbrtova@seznam.cz",
+          "registeredAt": "2018-03-13T11:55:24+01:00"
+        },
+        {
+          "name": "Andrea Vranová",
+          "email": "andrearoudna55@seznam.cz",
+          "registeredAt": "2021-01-17T05:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 35
+    },
+    {
+      "sponsorID": "13218553",
+      "sponsorName": "Marcela Šperlová",
+      "sponsorEmail": "kocka33@seznam.cz",
+      "sponsorTiandeID": "13218553",
+      "registrationsAllTime": 140,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2026-01-20T12:40:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Jana Zaoralová",
+          "email": "jana.semeniukova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Gabriela Sedláčková",
+          "email": "gabina74@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Hana Rohovska",
+          "email": "hanachnovakova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Soňa Samková",
+          "email": "T.Sonja@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Zuzana Řehořová",
+          "email": "rehorovazuzana@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 36
+    },
+    {
+      "sponsorID": "13123402",
+      "sponsorName": "Ivana Rajsiglová",
+      "sponsorEmail": "ivana.rajsiglova@post.cz",
+      "sponsorTiandeID": "13123402",
+      "registrationsAllTime": 137,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2026-03-20T16:35:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Miroslava Parobková",
+          "email": "m.parobkova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Gabriela Novotná",
+          "email": "gabriela_blazkova@centrum.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jitka Polanková",
+          "email": "jitulka.polankova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Petra Sojková",
+          "email": "petra.sojkova85@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Petra\tČížková",
+          "email": "petra.slunce@email.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 37
+    },
+    {
+      "sponsorID": "13320843",
+      "sponsorName": "Pavla Kavinová",
+      "sponsorEmail": "kavinova.pavla@seznam.cz",
+      "sponsorTiandeID": "13320843",
+      "registrationsAllTime": 131,
+      "registrationsLast30d": 3,
+      "lastRegistrationAt": "2026-04-07T14:01:12+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Hana Jirová",
+          "email": "H.Jirova@seznam.cz",
+          "registeredAt": "2017-10-19T01:00:00+02:00"
+        },
+        {
+          "name": "Šárka Koubová",
+          "email": "sarkar@tiscali.cz",
+          "registeredAt": "2017-10-22T10:00:00+02:00"
+        },
+        {
+          "name": "Michala Šimková",
+          "email": "mamca353@centrum.cz",
+          "registeredAt": "2017-10-22T11:00:00+02:00"
+        },
+        {
+          "name": "Iveta Bočanová",
+          "email": "iveta.bocanova@seznam.cz",
+          "registeredAt": "2017-10-22T11:00:00+02:00"
+        },
+        {
+          "name": "Jaroslava Peroutková",
+          "email": "jperoutkova@seznam.cz",
+          "registeredAt": "2017-10-22T10:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 38,
+      "rankLast30d": 9
+    },
+    {
+      "sponsorID": "13267366",
+      "sponsorName": "Hana Lafatová",
+      "sponsorEmail": "hana.lafatova@seznam.cz",
+      "sponsorTiandeID": "13267366",
+      "registrationsAllTime": 131,
+      "registrationsLast30d": 2,
+      "lastRegistrationAt": "2026-04-13T20:33:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Štěpánka Ferklová",
+          "email": "stefer@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Gabriela Krestýnová",
+          "email": "info@projektyplzen.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jaroslava Hajíčková",
+          "email": "joanynka@seznam.cz",
+          "registeredAt": "2017-07-24T12:19:33+02:00"
+        },
+        {
+          "name": "Eva Bočanová",
+          "email": "evisek.b@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Ivana Votavová",
+          "email": "votavka007@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 39,
+      "rankLast30d": 16
+    },
+    {
+      "sponsorID": "13314250",
+      "sponsorName": "Klára Thiele Jirková",
+      "sponsorEmail": "jirkova.klara@seznam.cz",
+      "sponsorTiandeID": "13314250",
+      "registrationsAllTime": 128,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2025-03-03T17:52:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Lenka Jiřinová",
+          "email": "Lenysa.j@seznam.cz",
+          "registeredAt": "2023-03-25T10:00:00+01:00"
+        },
+        {
+          "name": "Věra HAUEROVÁ",
+          "email": "hauerova.vera@seznam.cz",
+          "registeredAt": "2017-08-18T09:00:00+02:00"
+        },
+        {
+          "name": "Eva Štěpová",
+          "email": "eva@stepova.cz",
+          "registeredAt": "2017-08-19T04:00:00+02:00"
+        },
+        {
+          "name": "Zuzana Conková",
+          "email": "ZuzanaConkova@seznam.cz",
+          "registeredAt": "2017-08-20T12:00:00+02:00"
+        },
+        {
+          "name": "Zuzana Koldovská",
+          "email": "zuzana.koldovska@centrum.cz",
+          "registeredAt": "2017-08-25T08:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 40
+    },
+    {
+      "sponsorID": "13314257",
+      "sponsorName": "Věra HAUEROVÁ",
+      "sponsorEmail": "hauerova.vera@seznam.cz",
+      "sponsorTiandeID": "13314257",
+      "registrationsAllTime": 125,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-15T14:03:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Dana Muchová",
+          "email": "danca.muchova@seznam.cz",
+          "registeredAt": "2017-08-20T05:00:00+02:00"
+        },
+        {
+          "name": "Miluše Uzlová",
+          "email": "marcelauzlova@seznam.cz",
+          "registeredAt": "2017-08-21T11:00:00+02:00"
+        },
+        {
+          "name": "Ivana Kroupová",
+          "email": "i.kroupova@centrum.cz",
+          "registeredAt": "2017-08-21T09:00:00+02:00"
+        },
+        {
+          "name": "Marie Čekanová",
+          "email": "maricek56@seznam.cz",
+          "registeredAt": "2017-08-24T09:00:00+02:00"
+        },
+        {
+          "name": "Hana Krejčová",
+          "email": "Hanikrejcova@seznam.cz",
+          "registeredAt": "2017-08-24T09:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 41,
+      "rankLast30d": 25
+    },
+    {
+      "sponsorID": "13381168",
+      "sponsorName": "Věra Václavíková",
+      "sponsorEmail": "VeraVaclavikova@seznam.cz",
+      "sponsorTiandeID": "13381168",
+      "registrationsAllTime": 124,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-16T10:44:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Jitka Návarová",
+          "email": "matousjitka@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Veronika Chvojková",
+          "email": "verca.peskova@gmail.com",
+          "registeredAt": "2017-09-18T08:00:00+02:00"
+        },
+        {
+          "name": "Dana Hamplová",
+          "email": "hamplovadana@seznam.cz",
+          "registeredAt": "2022-09-14T04:00:00+02:00"
+        },
+        {
+          "name": "Gabriela Boháčová",
+          "email": "bohacova.gabriela@email.cz",
+          "registeredAt": "2017-11-21T08:00:00+01:00"
+        },
+        {
+          "name": "Milada Rampasová",
+          "email": "mrampasova@seznam.cz",
+          "registeredAt": "2018-02-21T12:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 42,
+      "rankLast30d": 26
+    },
+    {
+      "sponsorID": "13126219",
+      "sponsorName": "Marta Bezecná",
+      "sponsorEmail": "mbezecna@seznam.cz",
+      "sponsorTiandeID": "13126219",
+      "registrationsAllTime": 123,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2026-03-14T15:05:29+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Ivana Sokolová",
+          "email": "sokolova.khilma@gmail.com",
+          "registeredAt": "2022-01-26T11:00:00+01:00"
+        },
+        {
+          "name": "Lenka Krůpová",
+          "email": "fruide@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Petra Gregorová",
+          "email": "petula.gregorova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Vendula Hejdová",
+          "email": "vendula.hejdova@gmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Marcela Holajnová",
+          "email": "marcelaholajnova@centrum.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 43
+    },
+    {
+      "sponsorID": "13403743",
+      "sponsorName": "Michaela Nováková",
+      "sponsorEmail": "michaela.navratova@seznam.cz",
+      "sponsorTiandeID": "13403743",
+      "registrationsAllTime": 122,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2026-03-18T13:30:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Petra Brandová",
+          "email": "branpet@seznam.cz",
+          "registeredAt": "2023-04-24T02:00:00+02:00"
+        },
+        {
+          "name": "Martina Semrádová",
+          "email": "barvaduse@gmail.com",
+          "registeredAt": "2023-05-03T11:00:00+02:00"
+        },
+        {
+          "name": "Michaela Lišková",
+          "email": "liskovamisa@centrum.cz",
+          "registeredAt": "2018-02-05T18:15:34+01:00"
+        },
+        {
+          "name": "Lucie Weissová",
+          "email": "weissova37@seznam.cz",
+          "registeredAt": "2018-02-15T08:00:00+01:00"
+        },
+        {
+          "name": "Pavla Doleželová",
+          "email": "dolpa2@seznam.cz",
+          "registeredAt": "2018-03-07T08:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 44
+    },
+    {
+      "sponsorID": "13269574",
+      "sponsorName": "Lucie Biolková",
+      "sponsorEmail": "lucie.biolkova@seznam.cz",
+      "sponsorTiandeID": "13269574",
+      "registrationsAllTime": 121,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2025-08-20T08:58:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Květoslava Szczotková",
+          "email": "szczotkova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Judita Petrželová",
+          "email": "petrzelovajudita@email.cz",
+          "registeredAt": "2017-08-07T09:00:00+02:00"
+        },
+        {
+          "name": "Jolana Maroszová",
+          "email": "jolkamarosz@seznam.cz",
+          "registeredAt": "2017-08-07T09:00:00+02:00"
+        },
+        {
+          "name": "Milena Young",
+          "email": "young.milena@gmail.com",
+          "registeredAt": "2017-08-07T09:33:27+02:00"
+        },
+        {
+          "name": "Radana Zamrazilová-Lexová",
+          "email": "R.Zamrazilova@seznam.cz",
+          "registeredAt": "2017-08-07T09:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 45
+    },
+    {
+      "sponsorID": "13321030",
+      "sponsorName": "Ľubica Ľuptáková",
+      "sponsorEmail": "lubicasro@gmail.com",
+      "sponsorTiandeID": "13321030",
+      "registrationsAllTime": 118,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2026-01-19T13:13:32+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Iveta Valentová",
+          "email": "valentova.iveta@gmail.com",
+          "registeredAt": "2017-08-24T03:00:00+02:00"
+        },
+        {
+          "name": "Emília Mitterová",
+          "email": "e.mitterova@gmail.com",
+          "registeredAt": "2017-08-25T09:00:00+02:00"
+        },
+        {
+          "name": "Mária Zimková",
+          "email": "zimkova305@gmail.com",
+          "registeredAt": "2017-09-18T04:00:00+02:00"
+        },
+        {
+          "name": "Zuzana Vicianová",
+          "email": "vicianova.z@zoznam.sk",
+          "registeredAt": "2017-12-09T04:00:00+01:00"
+        },
+        {
+          "name": "Iveta Čákovská",
+          "email": "ivetacakovska@gmail.com",
+          "registeredAt": "2018-02-03T07:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 46
+    },
+    {
+      "sponsorID": "13310037",
+      "sponsorName": "Judita Petrželová",
+      "sponsorEmail": "petrzelovajudita@email.cz",
+      "sponsorTiandeID": "13310037",
+      "registrationsAllTime": 115,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2024-01-04T05:00:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Jitka Ammerová",
+          "email": "hammerkajitka@seznam.cz",
+          "registeredAt": "2017-09-27T06:00:00+02:00"
+        },
+        {
+          "name": "Jana Suchánková",
+          "email": "j.suchankova@atlas.cz",
+          "registeredAt": "2022-03-17T04:00:00+01:00"
+        },
+        {
+          "name": "Iveta Píšťková",
+          "email": "ivetapistkova@gmail.com",
+          "registeredAt": "2018-01-03T11:00:00+01:00"
+        },
+        {
+          "name": "Petra Stránská",
+          "email": "petrahradec@email.cz",
+          "registeredAt": "2018-01-05T10:00:00+01:00"
+        },
+        {
+          "name": "Renata Blažková",
+          "email": "renolda23@gmail.com",
+          "registeredAt": "2018-01-08T09:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 47
+    },
+    {
+      "sponsorID": "13202021",
+      "sponsorName": "Anna Celengová",
+      "sponsorEmail": "annacelengova@seznam.cz",
+      "sponsorTiandeID": "13202021",
+      "registrationsAllTime": 112,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2025-03-18T15:49:00+01:00",
+      "sampleRegistrants": [
+        {
+          "name": "Štefan Celenga",
+          "email": "stefan.celenga@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Pavlína Talafová",
+          "email": "talafovapavlina@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Katerina Jadviszczokova",
+          "email": "azloutek@seznam.cz",
+          "registeredAt": "2017-10-09T09:00:00+02:00"
+        },
+        {
+          "name": "Sylvie Vlachovičová",
+          "email": "sylvie.vlachovicova@seznam.cz",
+          "registeredAt": "2017-11-16T06:00:00+01:00"
+        },
+        {
+          "name": "Zdeňka Jopková",
+          "email": "jopkova.z@seznam.cz",
+          "registeredAt": "2018-02-07T08:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 48
+    },
+    {
+      "sponsorID": "13329514",
+      "sponsorName": "Hana Hübschová",
+      "sponsorEmail": "hanahubschova@seznam.cz",
+      "sponsorTiandeID": "13329514",
+      "registrationsAllTime": 111,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-24T12:35:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Petra Podešvová",
+          "email": "podesvova.p@centrum.cz",
+          "registeredAt": "2017-09-22T08:00:00+02:00"
+        },
+        {
+          "name": "Hana Papežová",
+          "email": "opca@seznam.cz",
+          "registeredAt": "2017-09-24T07:00:00+02:00"
+        },
+        {
+          "name": "Andrea Hebelková",
+          "email": "Hebelkova.Andrea@seznam.cz",
+          "registeredAt": "2017-10-12T08:00:00+02:00"
+        },
+        {
+          "name": "Ivona Cikánková",
+          "email": "ivona.cikankova@seznam.cz",
+          "registeredAt": "2022-11-24T08:00:00+01:00"
+        },
+        {
+          "name": "Pavla Pravdová",
+          "email": "pavlaPravdova85@seznam.cz",
+          "registeredAt": "2017-11-03T12:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 49,
+      "rankLast30d": 27
+    },
+    {
+      "sponsorID": "13373391",
+      "sponsorName": "Alena Novotná",
+      "sponsorEmail": "ala.n@seznam.cz",
+      "sponsorTiandeID": "13373391",
+      "registrationsAllTime": 107,
+      "registrationsLast30d": 0,
+      "lastRegistrationAt": "2025-09-07T21:48:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Renata Součková",
+          "email": "rensouckova@seznam.cz",
+          "registeredAt": "2022-12-06T12:00:00+01:00"
+        },
+        {
+          "name": "Renáta Charvátová",
+          "email": "renata.13@centrum.cz",
+          "registeredAt": "2018-02-13T04:00:00+01:00"
+        },
+        {
+          "name": "Olga STACHOVÁ",
+          "email": "olga.stachova@email.cz",
+          "registeredAt": "2018-02-14T08:00:00+01:00"
+        },
+        {
+          "name": "Květa Hurychová",
+          "email": "kvetahur@seznam.cz",
+          "registeredAt": "2018-02-28T07:00:00+01:00"
+        },
+        {
+          "name": "Jaroslava",
+          "email": "j-andrlova@seznam.cz",
+          "registeredAt": "2018-03-14T07:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 50
+    }
+  ],
+  "topSponsorsLast30d": [
+    {
+      "sponsorID": "13650710",
+      "sponsorName": "Rudolf Konfal",
+      "sponsorEmail": "rkonfal.rk@gmail.com",
+      "sponsorTiandeID": "13650710",
+      "registrationsAllTime": 1505,
+      "registrationsLast30d": 37,
+      "lastRegistrationAt": "2026-04-30T14:25:26+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Bohumila Viskova",
+          "email": "bohumila1961@email.cz",
+          "registeredAt": "2023-01-22T06:00:00+01:00"
+        },
+        {
+          "name": "Jana Hrdinová",
+          "email": "janca.hrdinova@gmail.com",
+          "registeredAt": "2017-07-24T12:19:25+02:00"
+        },
+        {
+          "name": "Helena Obrtelova",
+          "email": "amanda49@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Petra Hejduková",
+          "email": "petra.hejdukova@centrum.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Edita Hubená",
+          "email": "editahubena@seznam.cz",
+          "registeredAt": "2021-07-27T08:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 1,
+      "rankLast30d": 1
+    },
+    {
+      "sponsorID": "13621271",
+      "sponsorName": "Markéta Vysoká",
+      "sponsorEmail": "vysoka.marketa1@gmail.com",
+      "sponsorTiandeID": "13621271",
+      "registrationsAllTime": 144,
+      "registrationsLast30d": 11,
+      "lastRegistrationAt": "2026-04-29T14:01:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Miroslava Mazzoliniová",
+          "email": "m.mazzolini1@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jindra Síkorová",
+          "email": "SikorovaJindra@seznam.cz",
+          "registeredAt": "2018-02-19T08:00:00+01:00"
+        },
+        {
+          "name": "Václava šušnjarová",
+          "email": "vendulasusnjarova@seznam.cz",
+          "registeredAt": "2018-03-17T14:12:47+01:00"
+        },
+        {
+          "name": "Jindřiška Fialová",
+          "email": "jindrisinka.fialova@seznam.cz",
+          "registeredAt": "2018-04-04T19:23:53+02:00"
+        },
+        {
+          "name": "Jana Augustinova",
+          "email": "augu.jana@gmail.com",
+          "registeredAt": "2018-06-20T05:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 34,
+      "rankLast30d": 2
+    },
+    {
+      "sponsorID": "13728494",
+      "sponsorName": "Jana Jakoubková",
+      "sponsorEmail": "jana.jakoubkova@gmail.com",
+      "sponsorTiandeID": "13728494",
+      "registrationsAllTime": 179,
+      "registrationsLast30d": 10,
+      "lastRegistrationAt": "2026-04-24T11:45:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Iva Nevyjelová",
+          "email": "ivusks@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jana Bajerová",
+          "email": "bajerovajana@seznam.cz",
+          "registeredAt": "2023-01-09T12:00:00+01:00"
+        },
+        {
+          "name": "Jolana Slámová",
+          "email": "jola1234@seznam.cz",
+          "registeredAt": "2023-10-27T11:00:00+02:00"
+        },
+        {
+          "name": "Irena Sovová",
+          "email": "isovova@volny.cz",
+          "registeredAt": "2023-01-11T09:00:00+01:00"
+        },
+        {
+          "name": "Růžena Divišová",
+          "email": "diviska.ruzenka@seznam.cz",
+          "registeredAt": "2022-08-14T10:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 24,
+      "rankLast30d": 3
+    },
+    {
+      "sponsorID": "13210459",
+      "sponsorName": "Natalie Szmeková",
+      "sponsorEmail": "nati.sz@email.cz",
+      "sponsorTiandeID": "13210459",
+      "registrationsAllTime": 336,
+      "registrationsLast30d": 7,
+      "lastRegistrationAt": "2026-04-30T09:17:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Hana Szmeková",
+          "email": "Hana.Szmekova@gmail.com",
+          "registeredAt": "2022-12-31T11:00:00+01:00"
+        },
+        {
+          "name": "Urszula Dyrdova",
+          "email": "k.urszula@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Radka Rucká",
+          "email": "radka.rucka@seznam.cz",
+          "registeredAt": "2017-08-18T09:00:00+02:00"
+        },
+        {
+          "name": "Ivana Hemzová",
+          "email": "hemzovaivana@seznam.cz",
+          "registeredAt": "2017-08-19T10:00:00+02:00"
+        },
+        {
+          "name": "Jiřina Macháčová",
+          "email": "jiruska2@seznam.cz",
+          "registeredAt": "2017-09-11T20:18:16+02:00"
+        }
+      ],
+      "rankAllTime": 7,
+      "rankLast30d": 4
+    },
+    {
+      "sponsorID": "15277943",
+      "sponsorName": "Denisa Horová",
+      "sponsorEmail": "denisa.horova.tiande@gmail.com",
+      "sponsorTiandeID": "15277943",
+      "registrationsAllTime": 569,
+      "registrationsLast30d": 5,
+      "lastRegistrationAt": "2026-04-21T11:24:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Jaroslava Fišerová",
+          "email": "jaroslavafiserova@atlas.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Radka Zbožínková",
+          "email": "zbozinkova.radka@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Renata Jančová",
+          "email": "RendaDav@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Eva Kianicová",
+          "email": "kianicovaeva@gmail.com",
+          "registeredAt": "2017-07-24T12:19:28+02:00"
+        },
+        {
+          "name": "Lenka Roušavá",
+          "email": "lenka.rousava@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 3,
+      "rankLast30d": 5
+    },
+    {
+      "sponsorID": "13357365",
+      "sponsorName": "Jarmila Kaňová",
+      "sponsorEmail": "kanova.j@email.cz",
+      "sponsorTiandeID": "13357365",
+      "registrationsAllTime": 178,
+      "registrationsLast30d": 4,
+      "lastRegistrationAt": "2026-04-28T19:59:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Dominika Večerková",
+          "email": "D.kallerova@seznam.cz",
+          "registeredAt": "2023-01-23T11:00:00+01:00"
+        },
+        {
+          "name": "Magda Tomečková",
+          "email": "Baladynka@seznam.cz",
+          "registeredAt": "2017-12-06T09:00:00+01:00"
+        },
+        {
+          "name": "Simona Brodova",
+          "email": "sisa.nem@seznam.cz",
+          "registeredAt": "2017-12-12T10:00:00+01:00"
+        },
+        {
+          "name": "Jitka Brabencová",
+          "email": "jitka.brabencova@respect.cz",
+          "registeredAt": "2017-12-14T10:00:00+01:00"
+        },
+        {
+          "name": "Marcela Dorová",
+          "email": "MDorova@seznam.cz",
+          "registeredAt": "2018-01-20T08:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 26,
+      "rankLast30d": 6
+    },
+    {
+      "sponsorID": "13209843",
+      "sponsorName": "Jiřina Radová",
+      "sponsorEmail": "podnikani@jirinaradova.cz",
+      "sponsorTiandeID": "13209843",
+      "registrationsAllTime": 227,
+      "registrationsLast30d": 3,
+      "lastRegistrationAt": "2026-04-16T11:19:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Kateřina Štěpánková",
+          "email": "katerina.rihova.pardubice@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Petra Silpochova",
+          "email": "Petrasil@seznam.cz",
+          "registeredAt": "2023-08-20T10:00:00+02:00"
+        },
+        {
+          "name": "Irena Hrdá",
+          "email": "hrdaska@seznam.cz",
+          "registeredAt": "2017-07-24T12:19:34+02:00"
+        },
+        {
+          "name": "Svatava Krouparová",
+          "email": "svatava.krouparova@hotmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Dagmar Báčová",
+          "email": "damatopa@centrum.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 12,
+      "rankLast30d": 7
+    },
+    {
+      "sponsorID": "13182252",
+      "sponsorName": "Marie Krupková",
+      "sponsorEmail": "marie@krupci.cz",
+      "sponsorTiandeID": "13182252",
+      "registrationsAllTime": 197,
+      "registrationsLast30d": 3,
+      "lastRegistrationAt": "2026-04-15T10:44:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Lenka Šimíčková",
+          "email": "simickova17@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jana Michálková",
+          "email": "janicamichalkova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Karolína Pivková",
+          "email": "karolinapivkova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Anna Grmelová",
+          "email": "grmelka@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jiřina Feixová",
+          "email": "jirinka.feixova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 21,
+      "rankLast30d": 8
+    },
+    {
+      "sponsorID": "13320843",
+      "sponsorName": "Pavla Kavinová",
+      "sponsorEmail": "kavinova.pavla@seznam.cz",
+      "sponsorTiandeID": "13320843",
+      "registrationsAllTime": 131,
+      "registrationsLast30d": 3,
+      "lastRegistrationAt": "2026-04-07T14:01:12+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Hana Jirová",
+          "email": "H.Jirova@seznam.cz",
+          "registeredAt": "2017-10-19T01:00:00+02:00"
+        },
+        {
+          "name": "Šárka Koubová",
+          "email": "sarkar@tiscali.cz",
+          "registeredAt": "2017-10-22T10:00:00+02:00"
+        },
+        {
+          "name": "Michala Šimková",
+          "email": "mamca353@centrum.cz",
+          "registeredAt": "2017-10-22T11:00:00+02:00"
+        },
+        {
+          "name": "Iveta Bočanová",
+          "email": "iveta.bocanova@seznam.cz",
+          "registeredAt": "2017-10-22T11:00:00+02:00"
+        },
+        {
+          "name": "Jaroslava Peroutková",
+          "email": "jperoutkova@seznam.cz",
+          "registeredAt": "2017-10-22T10:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 38,
+      "rankLast30d": 9
+    },
+    {
+      "sponsorID": "6906148",
+      "sponsorName": "Renata Králová",
+      "sponsorEmail": "renata.kralova@kralovstvi-tiande.cz",
+      "sponsorTiandeID": "6906148",
+      "registrationsAllTime": 104,
+      "registrationsLast30d": 3,
+      "lastRegistrationAt": "2026-04-15T15:34:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Petra Pajerová",
+          "email": "info@vasetiande.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Simona Žáková",
+          "email": "simona.zakova@email.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Eva Bílá",
+          "email": "evabila4@gmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Andrea Svitáková",
+          "email": "andrea.svitakova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Pavel Ženožička",
+          "email": "hanouskovamartina@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankLast30d": 10
+    },
+    {
+      "sponsorID": "13128454",
+      "sponsorName": "Helena Mášlová",
+      "sponsorEmail": "lhenice@email.cz",
+      "sponsorTiandeID": "13128454",
+      "registrationsAllTime": 97,
+      "registrationsLast30d": 3,
+      "lastRegistrationAt": "2026-04-07T14:04:01+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Hana Eiblová",
+          "email": "santiago.hana@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Iveta Dörrichová",
+          "email": "dorrichovai@centrum.cz",
+          "registeredAt": "2017-07-24T12:19:31+02:00"
+        },
+        {
+          "name": "Miroslava Bartoňová",
+          "email": "miroslava.b@centrum.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Radmila Špirochová",
+          "email": "radaspiroch@centrum.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Lenka Amchová",
+          "email": "lenka.amchova@email.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankLast30d": 11
+    },
+    {
+      "sponsorID": "13619448",
+      "sponsorName": "Michaela Vokálová",
+      "sponsorEmail": "misa.kremenova@gmail.com",
+      "sponsorTiandeID": "13619448",
+      "registrationsAllTime": 86,
+      "registrationsLast30d": 3,
+      "lastRegistrationAt": "2026-05-01T09:30:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Petra Kalousová",
+          "email": "kalousova.dvd@seznam.cz",
+          "registeredAt": "2023-03-07T04:00:00+01:00"
+        },
+        {
+          "name": "Martina Burianova",
+          "email": "martina.kres@seznam.cz",
+          "registeredAt": "2021-10-14T05:00:00+02:00"
+        },
+        {
+          "name": "Barbora Ševčikova",
+          "email": "Barasevca@seznam.cz",
+          "registeredAt": "2019-09-19T14:44:09+02:00"
+        },
+        {
+          "name": "Soňa Reňaková",
+          "email": "sonkaprochazkova@seznam.cz",
+          "registeredAt": "2020-04-14T08:00:00+02:00"
+        },
+        {
+          "name": "Monika Marcaníková",
+          "email": "marcanikovam@centrum.cz",
+          "registeredAt": "2020-04-28T06:00:00+02:00"
+        }
+      ],
+      "rankLast30d": 12
+    },
+    {
+      "sponsorID": "13206161",
+      "sponsorName": "Jana Bařinková",
+      "sponsorEmail": "barinkova.jana@seznam.cz",
+      "sponsorTiandeID": "13206161",
+      "registrationsAllTime": 334,
+      "registrationsLast30d": 2,
+      "lastRegistrationAt": "2026-04-07T14:03:54+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Blanka Stibichova",
+          "email": "dommnich@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Věra Nesládková",
+          "email": "vera.nesladkova@seznam.cz",
+          "registeredAt": "2022-10-30T09:00:00+01:00"
+        },
+        {
+          "name": "Blanka Kučerová",
+          "email": "kucerova@compag.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Marcela Hussien",
+          "email": "muhli74@gmail.com",
+          "registeredAt": "2023-02-27T05:00:00+01:00"
+        },
+        {
+          "name": "Ilona Dohnalová",
+          "email": "dohnalkai@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 8,
+      "rankLast30d": 13
+    },
+    {
+      "sponsorID": "13147369",
+      "sponsorName": "Pavlína Macháčková",
+      "sponsorEmail": "tiandepavlina@email.cz",
+      "sponsorTiandeID": "13147369",
+      "registrationsAllTime": 222,
+      "registrationsLast30d": 2,
+      "lastRegistrationAt": "2026-04-19T18:44:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Martina Havlíková",
+          "email": "martinahrancikova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jana Hillová",
+          "email": "hillovajana@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Edita Kloparová",
+          "email": "ekloparova@gmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Ing. Markéta",
+          "email": "marketa.konecna@volny.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Petra Pospíšilová",
+          "email": "petulink@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 13,
+      "rankLast30d": 14
+    },
+    {
+      "sponsorID": "13223899",
+      "sponsorName": "Michaela Holinská",
+      "sponsorEmail": "mholinska@seznam.cz",
+      "sponsorTiandeID": "13223899",
+      "registrationsAllTime": 179,
+      "registrationsLast30d": 2,
+      "lastRegistrationAt": "2026-04-22T18:46:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Ivana Valachová",
+          "email": "ivana@ivanavalachov.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Eva Lněničková",
+          "email": "EvaLnenickova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Iveta Vejmělková",
+          "email": "ivevej@seznam.cz",
+          "registeredAt": "2021-09-06T11:00:00+02:00"
+        },
+        {
+          "name": "Petra Bustová",
+          "email": "peta.bustova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Radka Janatová",
+          "email": "radka.janatova@seznam.cz",
+          "registeredAt": "2017-07-24T12:19:36+02:00"
+        }
+      ],
+      "rankAllTime": 25,
+      "rankLast30d": 15
+    },
+    {
+      "sponsorID": "13267366",
+      "sponsorName": "Hana Lafatová",
+      "sponsorEmail": "hana.lafatova@seznam.cz",
+      "sponsorTiandeID": "13267366",
+      "registrationsAllTime": 131,
+      "registrationsLast30d": 2,
+      "lastRegistrationAt": "2026-04-13T20:33:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Štěpánka Ferklová",
+          "email": "stefer@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Gabriela Krestýnová",
+          "email": "info@projektyplzen.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jaroslava Hajíčková",
+          "email": "joanynka@seznam.cz",
+          "registeredAt": "2017-07-24T12:19:33+02:00"
+        },
+        {
+          "name": "Eva Bočanová",
+          "email": "evisek.b@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Ivana Votavová",
+          "email": "votavka007@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 39,
+      "rankLast30d": 16
+    },
+    {
+      "sponsorID": "13779293",
+      "sponsorName": "Terezia Vaľková",
+      "sponsorEmail": "tereziavalkova@gmail.com",
+      "sponsorTiandeID": "13779293",
+      "registrationsAllTime": 80,
+      "registrationsLast30d": 2,
+      "lastRegistrationAt": "2026-04-11T20:35:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Renata Vodičková",
+          "email": "renka.vodicka@gmail.com",
+          "registeredAt": "2022-04-07T05:00:00+02:00"
+        },
+        {
+          "name": "Ingrid Krottakova",
+          "email": "ikrottakova@gmail.com",
+          "registeredAt": "2022-05-05T01:00:00+02:00"
+        },
+        {
+          "name": "Erika Kocúrová",
+          "email": "ermikoknm@gmail.com",
+          "registeredAt": "2022-05-15T09:00:00+02:00"
+        },
+        {
+          "name": "Dominika Fiterova",
+          "email": "fiterovadominika149@gmail.com",
+          "registeredAt": "2022-12-01T08:00:00+01:00"
+        },
+        {
+          "name": "Libuše Begerova",
+          "email": "lbegerova1@gmail.com",
+          "registeredAt": "2022-12-01T08:00:00+01:00"
+        }
+      ],
+      "rankLast30d": 17
+    },
+    {
+      "sponsorID": "13360657",
+      "sponsorName": "Petra Nekovářová",
+      "sponsorEmail": "pnekovar@seznam.cz",
+      "sponsorTiandeID": "13360657",
+      "registrationsAllTime": 40,
+      "registrationsLast30d": 2,
+      "lastRegistrationAt": "2026-04-25T11:27:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Jana Kučerová",
+          "email": "ropuchy@seznam.cz",
+          "registeredAt": "2017-11-29T07:00:00+01:00"
+        },
+        {
+          "name": "Drahuše Třmínková",
+          "email": "drahuse.trminkova@seznam.cz",
+          "registeredAt": "2017-12-08T01:00:00+01:00"
+        },
+        {
+          "name": "Petra Novotná",
+          "email": "petra@bluerent.cz",
+          "registeredAt": "2018-01-29T04:00:00+01:00"
+        },
+        {
+          "name": "Iveta Kouďová",
+          "email": "koudova.i@seznam.cz",
+          "registeredAt": "2018-02-06T08:00:00+01:00"
+        },
+        {
+          "name": "Zuzana Petráčková",
+          "email": "1petrackova@seznam.cz",
+          "registeredAt": "2018-03-15T06:00:00+01:00"
+        }
+      ],
+      "rankLast30d": 18
+    },
+    {
+      "sponsorID": "13471336",
+      "sponsorName": "Milada Fohlerová",
+      "sponsorEmail": "mfohlerova@centrum.cz",
+      "sponsorTiandeID": "13471336",
+      "registrationsAllTime": 25,
+      "registrationsLast30d": 2,
+      "lastRegistrationAt": "2026-04-16T09:18:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Martina Kůtová",
+          "email": "martina.kutova@flf.cz",
+          "registeredAt": "2018-08-16T02:00:00+02:00"
+        },
+        {
+          "name": "Romana Volná",
+          "email": "amarovo@seznam.cz",
+          "registeredAt": "2018-08-16T03:00:00+02:00"
+        },
+        {
+          "name": "Zuzana Nevolová",
+          "email": "zuzana.nevolova@seznam.cz",
+          "registeredAt": "2018-08-28T03:00:00+02:00"
+        },
+        {
+          "name": "Tereza Fohlerová",
+          "email": "fohlerka@gmail.com",
+          "registeredAt": "2018-10-20T08:00:00+02:00"
+        },
+        {
+          "name": "Iva Petrová",
+          "email": "ipetrova@tiscali.cz",
+          "registeredAt": "2018-12-11T03:00:00+01:00"
+        }
+      ],
+      "rankLast30d": 19
+    },
+    {
+      "sponsorID": "13859913",
+      "sponsorName": "Anna Hajžinová",
+      "sponsorEmail": "anna.hajzinova@gmail.com",
+      "sponsorTiandeID": "13859913",
+      "registrationsAllTime": 14,
+      "registrationsLast30d": 2,
+      "lastRegistrationAt": "2026-04-18T21:42:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Katarína Verčimáková",
+          "email": "curlock@gmail.com",
+          "registeredAt": "2024-08-06T11:10:00+02:00"
+        },
+        {
+          "name": "Dominika Šlangová",
+          "email": "Nikuska481@azet.sk",
+          "registeredAt": "2024-08-07T09:30:00+02:00"
+        },
+        {
+          "name": "Silvia Mráziková",
+          "email": "baskaajo@gmail.com",
+          "registeredAt": "2024-08-09T13:40:00+02:00"
+        },
+        {
+          "name": "Slavomíra Kopasová",
+          "email": "slavomirakopasova@gmail.com",
+          "registeredAt": "2024-08-14T15:10:00+02:00"
+        },
+        {
+          "name": "Miroslava Legiňová",
+          "email": "mirka-4ka@azet.sk",
+          "registeredAt": "2024-09-09T19:28:00+02:00"
+        }
+      ],
+      "rankLast30d": 20
+    },
+    {
+      "sponsorID": "13400550",
+      "sponsorName": "Alena Mikulášková",
+      "sponsorEmail": "alena.24@seznam.cz",
+      "sponsorTiandeID": "13400550",
+      "registrationsAllTime": 206,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-07T14:02:57+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Alžběta Štěpánová",
+          "email": "alzbetastepanova@gmail.com",
+          "registeredAt": "2021-10-21T09:00:00+02:00"
+        },
+        {
+          "name": "Lucie Raschová",
+          "email": "Lucille7@centrum.cz",
+          "registeredAt": "2017-10-26T21:46:02+02:00"
+        },
+        {
+          "name": "Marečková Hana",
+          "email": "kvetinkahanicka@seznam.cz",
+          "registeredAt": "2017-11-07T09:37:11+01:00"
+        },
+        {
+          "name": "Gabriela Wiesnetová",
+          "email": "xgabca.v@seznam.cz",
+          "registeredAt": "2022-03-24T04:00:00+01:00"
+        },
+        {
+          "name": "Adéla Tauerová",
+          "email": "Knopfova.A@seznam.cz",
+          "registeredAt": "2018-02-01T07:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 17,
+      "rankLast30d": 21
+    },
+    {
+      "sponsorID": "13065787",
+      "sponsorName": "Andrea Svitáková",
+      "sponsorEmail": "andrea.svitakova@seznam.cz",
+      "sponsorTiandeID": "13065787",
+      "registrationsAllTime": 181,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-16T17:07:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Gabriela Smolová",
+          "email": "g.smolova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Zdeňka Matoušková",
+          "email": "siluetabenesov@email.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Ilona Hlúchová",
+          "email": "ilona.hluchova@gmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Renata Martínková",
+          "email": "r.martinkova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Zdeňka Šetková",
+          "email": "zdenka.log@tiscali.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 23,
+      "rankLast30d": 22
+    },
+    {
+      "sponsorID": "13103253",
+      "sponsorName": "Monika Nevečeřalová",
+      "sponsorEmail": "monikatiande1970@gmail.com",
+      "sponsorTiandeID": "13103253",
+      "registrationsAllTime": 174,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-07T14:00:32+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Ivana Tichovská",
+          "email": "gearzy@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Monika Čížová",
+          "email": "strelka2005@seznam.cz",
+          "registeredAt": "2023-03-13T05:00:00+01:00"
+        },
+        {
+          "name": "Hana Domesová",
+          "email": "hanaka.d@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Marcela Formánková",
+          "email": "celaformicka@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jana Goldmannová",
+          "email": "goldici@email.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 27,
+      "rankLast30d": 23
+    },
+    {
+      "sponsorID": "13249874",
+      "sponsorName": "Marta Neumannová",
+      "sponsorEmail": "m.neumannova@centrum.cz",
+      "sponsorTiandeID": "13249874",
+      "registrationsAllTime": 159,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-22T15:03:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Ivana Nožková",
+          "email": "nozkovai@seznam.cz",
+          "registeredAt": "2017-07-24T12:19:26+02:00"
+        },
+        {
+          "name": "Lucie Nová",
+          "email": "luckasynkova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Anna Toužimská",
+          "email": "brichackova.anicka@gmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Jan Cmunt",
+          "email": "jancmunt@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Zdenka Lodková",
+          "email": "zx100@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 30,
+      "rankLast30d": 24
+    },
+    {
+      "sponsorID": "13314257",
+      "sponsorName": "Věra HAUEROVÁ",
+      "sponsorEmail": "hauerova.vera@seznam.cz",
+      "sponsorTiandeID": "13314257",
+      "registrationsAllTime": 125,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-15T14:03:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Dana Muchová",
+          "email": "danca.muchova@seznam.cz",
+          "registeredAt": "2017-08-20T05:00:00+02:00"
+        },
+        {
+          "name": "Miluše Uzlová",
+          "email": "marcelauzlova@seznam.cz",
+          "registeredAt": "2017-08-21T11:00:00+02:00"
+        },
+        {
+          "name": "Ivana Kroupová",
+          "email": "i.kroupova@centrum.cz",
+          "registeredAt": "2017-08-21T09:00:00+02:00"
+        },
+        {
+          "name": "Marie Čekanová",
+          "email": "maricek56@seznam.cz",
+          "registeredAt": "2017-08-24T09:00:00+02:00"
+        },
+        {
+          "name": "Hana Krejčová",
+          "email": "Hanikrejcova@seznam.cz",
+          "registeredAt": "2017-08-24T09:00:00+02:00"
+        }
+      ],
+      "rankAllTime": 41,
+      "rankLast30d": 25
+    },
+    {
+      "sponsorID": "13381168",
+      "sponsorName": "Věra Václavíková",
+      "sponsorEmail": "VeraVaclavikova@seznam.cz",
+      "sponsorTiandeID": "13381168",
+      "registrationsAllTime": 124,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-16T10:44:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Jitka Návarová",
+          "email": "matousjitka@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Veronika Chvojková",
+          "email": "verca.peskova@gmail.com",
+          "registeredAt": "2017-09-18T08:00:00+02:00"
+        },
+        {
+          "name": "Dana Hamplová",
+          "email": "hamplovadana@seznam.cz",
+          "registeredAt": "2022-09-14T04:00:00+02:00"
+        },
+        {
+          "name": "Gabriela Boháčová",
+          "email": "bohacova.gabriela@email.cz",
+          "registeredAt": "2017-11-21T08:00:00+01:00"
+        },
+        {
+          "name": "Milada Rampasová",
+          "email": "mrampasova@seznam.cz",
+          "registeredAt": "2018-02-21T12:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 42,
+      "rankLast30d": 26
+    },
+    {
+      "sponsorID": "13329514",
+      "sponsorName": "Hana Hübschová",
+      "sponsorEmail": "hanahubschova@seznam.cz",
+      "sponsorTiandeID": "13329514",
+      "registrationsAllTime": 111,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-24T12:35:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Petra Podešvová",
+          "email": "podesvova.p@centrum.cz",
+          "registeredAt": "2017-09-22T08:00:00+02:00"
+        },
+        {
+          "name": "Hana Papežová",
+          "email": "opca@seznam.cz",
+          "registeredAt": "2017-09-24T07:00:00+02:00"
+        },
+        {
+          "name": "Andrea Hebelková",
+          "email": "Hebelkova.Andrea@seznam.cz",
+          "registeredAt": "2017-10-12T08:00:00+02:00"
+        },
+        {
+          "name": "Ivona Cikánková",
+          "email": "ivona.cikankova@seznam.cz",
+          "registeredAt": "2022-11-24T08:00:00+01:00"
+        },
+        {
+          "name": "Pavla Pravdová",
+          "email": "pavlaPravdova85@seznam.cz",
+          "registeredAt": "2017-11-03T12:00:00+01:00"
+        }
+      ],
+      "rankAllTime": 49,
+      "rankLast30d": 27
+    },
+    {
+      "sponsorID": "13649123",
+      "sponsorName": "Jana Janíková",
+      "sponsorEmail": "jana11051985@seznam.cz",
+      "sponsorTiandeID": "13649123",
+      "registrationsAllTime": 99,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-08T17:48:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Denisa Navrathová",
+          "email": "denisa.navrathova@seznam.cz",
+          "registeredAt": "2022-03-23T10:00:00+01:00"
+        },
+        {
+          "name": "Monika Tomíčková",
+          "email": "tomickova.monika@seznam.cz",
+          "registeredAt": "2023-09-04T04:00:00+02:00"
+        },
+        {
+          "name": "Pavlína Škrabalová",
+          "email": "skrabalovi@seznam.cz",
+          "registeredAt": "2020-04-28T05:00:00+02:00"
+        },
+        {
+          "name": "Radka Kreibichová",
+          "email": "Radomi-la@seznam.cz",
+          "registeredAt": "2020-04-30T05:00:00+02:00"
+        },
+        {
+          "name": "Kateřina Palyzová",
+          "email": "katerina.palyzova@seznam.cz",
+          "registeredAt": "2020-05-18T08:00:00+02:00"
+        }
+      ],
+      "rankLast30d": 28
+    },
+    {
+      "sponsorID": "13197546",
+      "sponsorName": "Lucie Kmentová",
+      "sponsorEmail": "l.kmentova@centrum.cz",
+      "sponsorTiandeID": "13197546",
+      "registrationsAllTime": 81,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-28T13:33:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Andrea Novotná",
+          "email": "androna76@gmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Růžena Janzová",
+          "email": "janzova.r@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Lucie Križanová",
+          "email": "lucie.podolanova@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Petra Nestlerová",
+          "email": "petula.cerna@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Veronika Šolcová",
+          "email": "velvetdevil80@gmail.com",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        }
+      ],
+      "rankLast30d": 29
+    },
+    {
+      "sponsorID": "13318959",
+      "sponsorName": "Eva Štěpová",
+      "sponsorEmail": "eva@stepova.cz",
+      "sponsorTiandeID": "13318959",
+      "registrationsAllTime": 70,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-07T14:00:26+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Dagmar Jurišicová",
+          "email": "babi73@seznam.cz",
+          "registeredAt": "2017-08-19T05:00:00+02:00"
+        },
+        {
+          "name": "Iva Mitbauerova",
+          "email": "imitbauerova@seznam.cz",
+          "registeredAt": "2017-08-20T02:00:00+02:00"
+        },
+        {
+          "name": "Jana Matěnová",
+          "email": "matenovajana@seznam.cz",
+          "registeredAt": "2017-08-29T01:00:00+02:00"
+        },
+        {
+          "name": "Jiřina Rešová",
+          "email": "resoji@centrum.cz",
+          "registeredAt": "2017-08-29T06:00:00+02:00"
+        },
+        {
+          "name": "Jana Pašková",
+          "email": "savanaone@seznam.cz",
+          "registeredAt": "2017-09-05T09:00:00+02:00"
+        }
+      ],
+      "rankLast30d": 30
+    },
+    {
+      "sponsorID": "13425255",
+      "sponsorName": "Daňková Michaela",
+      "sponsorEmail": "misadankova75@seznam.cz",
+      "sponsorTiandeID": "13425255",
+      "registrationsAllTime": 53,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-18T10:20:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Martina Zapletalová",
+          "email": "zapletalova.M1@seznam.cz",
+          "registeredAt": "2018-08-25T18:26:12+02:00"
+        },
+        {
+          "name": "PETRA ZAMAZALOVÁ",
+          "email": "Zamazalova16@seznam.cz",
+          "registeredAt": "2018-10-11T01:00:00+02:00"
+        },
+        {
+          "name": "JANA ZÁVODNÍKOVÁ",
+          "email": "janazavodnik@seznam.cz",
+          "registeredAt": "2018-11-03T07:00:00+01:00"
+        },
+        {
+          "name": "Jiřina Infnerová",
+          "email": "jirina.infnerova@seznam.cz",
+          "registeredAt": "2018-11-08T01:00:00+01:00"
+        },
+        {
+          "name": "JANA SIGMUNDOVÁ",
+          "email": "dratvice1@seznam.cz",
+          "registeredAt": "2018-11-19T09:00:00+01:00"
+        }
+      ],
+      "rankLast30d": 31
+    },
+    {
+      "sponsorID": "13847991",
+      "sponsorName": "Kristýna Keszegová",
+      "sponsorEmail": "tyna.keszeg@seznam.cz",
+      "sponsorTiandeID": "13847991",
+      "registrationsAllTime": 51,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-20T20:37:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Marcela Langhansová",
+          "email": "maca.langhansova@seznam.cz",
+          "registeredAt": "2021-06-22T11:00:00+02:00"
+        },
+        {
+          "name": "Zuzana Mašková",
+          "email": "Sjuuzn@icloud.com",
+          "registeredAt": "2021-08-04T07:00:00+02:00"
+        },
+        {
+          "name": "Romana Novotná",
+          "email": "RVanouckova@seznam.cz",
+          "registeredAt": "2022-01-02T02:00:00+01:00"
+        },
+        {
+          "name": "Alla Kupcová",
+          "email": "allakovalchuk@seznam.cz",
+          "registeredAt": "2024-01-10T02:00:00+01:00"
+        },
+        {
+          "name": "Michaela Blažková",
+          "email": "blazkova.mich@seznam.cz",
+          "registeredAt": "2022-02-17T02:00:00+01:00"
+        }
+      ],
+      "rankLast30d": 32
+    },
+    {
+      "sponsorID": "13449544",
+      "sponsorName": "Kateřina Častulíková",
+      "sponsorEmail": "charliene@seznam.cz",
+      "sponsorTiandeID": "13449544",
+      "registrationsAllTime": 32,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-21T15:44:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Martina Jevická",
+          "email": "martinajevicka@seznam.cz",
+          "registeredAt": "2018-05-09T12:00:00+02:00"
+        },
+        {
+          "name": "Jiřina Kučerová",
+          "email": "jiribabika@seznam.cz",
+          "registeredAt": "2018-05-26T10:00:00+02:00"
+        },
+        {
+          "name": "Kristina Janásková",
+          "email": "Janaskovak78@gmail.com",
+          "registeredAt": "2018-06-01T04:00:00+02:00"
+        },
+        {
+          "name": "Markéta Horáková",
+          "email": "simkovamarketa@seznam.cz",
+          "registeredAt": "2018-06-11T08:00:00+02:00"
+        },
+        {
+          "name": "Alena Mařáková",
+          "email": "marakova.ala@seznam.cz",
+          "registeredAt": "2018-06-13T10:00:00+02:00"
+        }
+      ],
+      "rankLast30d": 33
+    },
+    {
+      "sponsorID": "13687893",
+      "sponsorName": "Lucia Farkašová",
+      "sponsorEmail": "farkasova.lucia@seznam.cz",
+      "sponsorTiandeID": "13687893",
+      "registrationsAllTime": 21,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-15T09:44:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Marianna Juročková",
+          "email": "majka645645@gmail.com",
+          "registeredAt": "2020-05-24T08:00:00+02:00"
+        },
+        {
+          "name": "Martina Buchtova",
+          "email": "marbuc3315@gmail.com",
+          "registeredAt": "2020-08-01T12:00:00+02:00"
+        },
+        {
+          "name": "Zina Rudová",
+          "email": "rudova.zina@centrum.cz",
+          "registeredAt": "2020-08-25T11:00:00+02:00"
+        },
+        {
+          "name": "Hana Novotná",
+          "email": "hanicicicka@seznam.cz",
+          "registeredAt": "2020-08-26T01:00:00+02:00"
+        },
+        {
+          "name": "Eva Mazuráková",
+          "email": "eva.mazurakova@seznam.cz",
+          "registeredAt": "2020-10-26T09:00:00+01:00"
+        }
+      ],
+      "rankLast30d": 34
+    },
+    {
+      "sponsorID": "13341563",
+      "sponsorName": "Iva Kazdová",
+      "sponsorEmail": "ih27@seznam.cz",
+      "sponsorTiandeID": "13341563",
+      "registrationsAllTime": 17,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-27T22:44:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Irena Miklíková",
+          "email": "irena.miklikova@centrum.cz",
+          "registeredAt": "2018-10-12T10:00:00+02:00"
+        },
+        {
+          "name": "Simona Parkánová",
+          "email": "parkans@seznam.cz",
+          "registeredAt": "2019-07-05T05:00:00+02:00"
+        },
+        {
+          "name": "Marie Klimešová",
+          "email": "patrice@email.cz",
+          "registeredAt": "2019-08-16T02:00:00+02:00"
+        },
+        {
+          "name": "Jana Wenke",
+          "email": "wenkejana@seznam.cz",
+          "registeredAt": "2019-08-20T08:00:00+02:00"
+        },
+        {
+          "name": "Ilona Mušálková",
+          "email": "ilona.musalkova@seznam.cz",
+          "registeredAt": "2019-08-29T10:00:00+02:00"
+        }
+      ],
+      "rankLast30d": 35
+    },
+    {
+      "sponsorID": "13483405",
+      "sponsorName": "Barbora Mašková",
+      "sponsorEmail": "bara.meli@seznam.cz",
+      "sponsorTiandeID": "13483405",
+      "registrationsAllTime": 13,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-05-03T18:31:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Jana Brodská",
+          "email": "j.brodska@seznam.cz",
+          "registeredAt": "2022-11-03T04:00:00+01:00"
+        },
+        {
+          "name": "Kamila Kotrcová",
+          "email": "kamilakotrcova@seznam.cz",
+          "registeredAt": "2019-07-29T07:00:00+02:00"
+        },
+        {
+          "name": "Kateřina Matulová",
+          "email": "km.matulova@seznam.cz",
+          "registeredAt": "2019-08-21T03:00:00+02:00"
+        },
+        {
+          "name": "Pavla Velíšková",
+          "email": "veliskovapavla@seznam.cz",
+          "registeredAt": "2019-08-22T11:00:00+02:00"
+        },
+        {
+          "name": "Martina Bezchlebová",
+          "email": "be.mart@centrum.cz",
+          "registeredAt": "2020-07-13T03:00:00+02:00"
+        }
+      ],
+      "rankLast30d": 36
+    },
+    {
+      "sponsorID": "13519168",
+      "sponsorName": "13519168",
+      "sponsorEmail": "",
+      "sponsorTiandeID": "13519168",
+      "registrationsAllTime": 12,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-20T10:30:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Lucie Buňátová",
+          "email": "lucik.7@seznam.cz",
+          "registeredAt": "2017-07-24T12:00:00+02:00"
+        },
+        {
+          "name": "Eva Liebezeitová",
+          "email": "ewaliebezeitova@atlas.cz",
+          "registeredAt": "2018-02-12T15:58:24+01:00"
+        },
+        {
+          "name": "Iveta Roletzká",
+          "email": "iveta.roletzka@gmail.com",
+          "registeredAt": "2018-03-24T17:17:43+01:00"
+        },
+        {
+          "name": "Martina Kociánová-Stratilová",
+          "email": "mar.koc.83@seznam.cz",
+          "registeredAt": "2018-05-03T21:33:26+02:00"
+        },
+        {
+          "name": "Michaela Marešová",
+          "email": "sandova4@seznam.cz",
+          "registeredAt": "2018-05-16T10:00:00+02:00"
+        }
+      ],
+      "rankLast30d": 37
+    },
+    {
+      "sponsorID": "13572129",
+      "sponsorName": "Erika Kocisova",
+      "sponsorEmail": "erika.kocis@azet.sk",
+      "sponsorTiandeID": "13572129",
+      "registrationsAllTime": 12,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-28T20:38:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Ing. Elenka",
+          "email": "hetars@gmail.com",
+          "registeredAt": "2024-01-17T07:00:00+01:00"
+        },
+        {
+          "name": "Alica Cabanová",
+          "email": "acabanova@gmail.com",
+          "registeredAt": "2024-01-17T08:00:00+01:00"
+        },
+        {
+          "name": "Iveta Lassuova",
+          "email": "ivetalassu@gmail.com",
+          "registeredAt": "2024-01-17T08:00:00+01:00"
+        },
+        {
+          "name": "Renata Ňochová",
+          "email": "renata.nochova@zoznam.sk",
+          "registeredAt": "2024-01-17T08:00:00+01:00"
+        },
+        {
+          "name": "Janka Dorkinova",
+          "email": "janka.svadobka@gmail.com",
+          "registeredAt": "2024-01-17T09:00:00+01:00"
+        }
+      ],
+      "rankLast30d": 38
+    },
+    {
+      "sponsorID": "15268534",
+      "sponsorName": "Eva Adamová",
+      "sponsorEmail": "eva-adamova@seznam.cz",
+      "sponsorTiandeID": "15268534",
+      "registrationsAllTime": 12,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-23T20:33:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Eva Doleželová",
+          "email": "dolezelovae510@gmail.com",
+          "registeredAt": "2025-09-24T16:28:00+02:00"
+        },
+        {
+          "name": "Daniela Hanáková",
+          "email": "danielahanak@seznam.cz",
+          "registeredAt": "2025-10-09T18:50:00+02:00"
+        },
+        {
+          "name": "Olga Martynková",
+          "email": "martynkovaolga@seznam.cz",
+          "registeredAt": "2025-11-25T20:58:00+01:00"
+        },
+        {
+          "name": "Ivana Juračková",
+          "email": "ivanaskudrikova@seznam.cz",
+          "registeredAt": "2025-12-08T17:18:00+01:00"
+        },
+        {
+          "name": "Olga Hrušková",
+          "email": "olgahruskova@seznam.cz",
+          "registeredAt": "2025-12-09T18:58:00+01:00"
+        }
+      ],
+      "rankLast30d": 39
+    },
+    {
+      "sponsorID": "14223956",
+      "sponsorName": "14223956",
+      "sponsorEmail": "",
+      "sponsorTiandeID": "14223956",
+      "registrationsAllTime": 10,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-07T13:58:29+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Jarmila Žitná",
+          "email": "jaja.zitna@seznam.cz",
+          "registeredAt": "2017-08-24T09:43:58+02:00"
+        },
+        {
+          "name": "Andrea Zavacká",
+          "email": "a.zavacka@azet.sk",
+          "registeredAt": "2018-11-23T18:09:48+01:00"
+        },
+        {
+          "name": "Jana Heroldová",
+          "email": "jana.heroldova@outdoorconcept.cz",
+          "registeredAt": "2018-11-27T11:00:00+01:00"
+        },
+        {
+          "name": "Dana Knechtová",
+          "email": "knechtova.dana@seznam.cz",
+          "registeredAt": "2019-09-25T22:26:18+02:00"
+        },
+        {
+          "name": "Alena Kolářová",
+          "email": "alena.kolarova@autodanicek.cz",
+          "registeredAt": "2024-07-13T07:51:00+02:00"
+        }
+      ],
+      "rankLast30d": 40
+    },
+    {
+      "sponsorID": "15338921",
+      "sponsorName": "Martina Fallerová",
+      "sponsorEmail": "Martinafallerova@gmail.com",
+      "sponsorTiandeID": "15338921",
+      "registrationsAllTime": 9,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-16T11:52:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Zuzana Súkeníková",
+          "email": "zuzanec@gmail.com",
+          "registeredAt": "2026-01-09T14:05:00+01:00"
+        },
+        {
+          "name": "Jarka Kňažská",
+          "email": "jajaknazska@gmail.com",
+          "registeredAt": "2026-01-09T14:47:00+01:00"
+        },
+        {
+          "name": "Marcela Látalová",
+          "email": "marcela.latalova@volny.cz",
+          "registeredAt": "2026-01-20T16:49:00+01:00"
+        },
+        {
+          "name": "Timea Ostrihoňová",
+          "email": "b.timea@post.sk",
+          "registeredAt": "2026-01-22T15:23:00+01:00"
+        },
+        {
+          "name": "Veronika Kubíková",
+          "email": "veronikakubikova89@gmail.com",
+          "registeredAt": "2026-01-26T17:19:00+01:00"
+        }
+      ],
+      "rankLast30d": 41
+    },
+    {
+      "sponsorID": "5220904",
+      "sponsorName": "5220904",
+      "sponsorEmail": "",
+      "sponsorTiandeID": "5220904",
+      "registrationsAllTime": 4,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-15T18:16:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Dana Suchecka",
+          "email": "sdanus@seznam.cz",
+          "registeredAt": "2018-02-24T06:00:00+01:00"
+        },
+        {
+          "name": "Ludmila Drečevič",
+          "email": "drecevic@centrum.cz",
+          "registeredAt": "2019-07-20T11:00:00+02:00"
+        },
+        {
+          "name": "Naďa Vyhlídalová",
+          "email": "nadezdavyhlidalova@gmail.com",
+          "registeredAt": "2023-10-27T06:00:00+02:00"
+        },
+        {
+          "name": "Lucie Juránková",
+          "email": "lucaruzickovaa@seznam.cz",
+          "registeredAt": "2026-04-15T18:16:00+02:00"
+        }
+      ],
+      "rankLast30d": 42
+    },
+    {
+      "sponsorID": "13315127",
+      "sponsorName": "Zdena Kalinová",
+      "sponsorEmail": "kalinova.zden@seznam.cz",
+      "sponsorTiandeID": "13315127",
+      "registrationsAllTime": 4,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-28T14:06:20+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Pavla Bauerová",
+          "email": "bauerova.pavla@seznam.cz",
+          "registeredAt": "2018-08-08T05:00:00+02:00"
+        },
+        {
+          "name": "Ludmila Radoňová",
+          "email": "ludmilaradonova@seznam.cz",
+          "registeredAt": "2026-01-14T10:30:00+01:00"
+        },
+        {
+          "name": "Veronika Zikanová",
+          "email": "veronikazikanova@centrum.cz",
+          "registeredAt": "2026-03-07T18:55:00+01:00"
+        },
+        {
+          "name": "Stanislava Smolková",
+          "email": "stana.vosmikova@seznam.cz",
+          "registeredAt": "2026-04-28T14:06:20+02:00"
+        }
+      ],
+      "rankLast30d": 43
+    },
+    {
+      "sponsorID": "14047056",
+      "sponsorName": "Denisa Buďová",
+      "sponsorEmail": "deddynaa@seznam.cz",
+      "sponsorTiandeID": "14047056",
+      "registrationsAllTime": 3,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-07T14:01:14+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Radana Zapletalová",
+          "email": "aarraa@seznam.cz",
+          "registeredAt": "2024-09-14T13:01:00+02:00"
+        },
+        {
+          "name": "Libuše Sobotková",
+          "email": "sobotkovalib@seznam.cz",
+          "registeredAt": "2024-10-31T13:50:00+01:00"
+        },
+        {
+          "name": "Iva Brabcová",
+          "email": "brabcova.iva@seznam.cz",
+          "registeredAt": "2026-04-07T14:01:14+02:00"
+        }
+      ],
+      "rankLast30d": 44
+    },
+    {
+      "sponsorID": "14142146",
+      "sponsorName": "Ivana Kunešová",
+      "sponsorEmail": "ivanakunes@seznam.cz",
+      "sponsorTiandeID": "14142146",
+      "registrationsAllTime": 3,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-22T19:51:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Irena Melicharová",
+          "email": "ikasramkova@email.cz",
+          "registeredAt": "2024-04-10T19:31:00+02:00"
+        },
+        {
+          "name": "Ivana Kunešová",
+          "email": "ivanakunesova586@gmail.com",
+          "registeredAt": "2025-12-10T13:03:00+01:00"
+        },
+        {
+          "name": "Irena Polenová",
+          "email": "irena.polenova@seznam.cz",
+          "registeredAt": "2026-04-22T19:51:00+02:00"
+        }
+      ],
+      "rankLast30d": 45
+    },
+    {
+      "sponsorID": "13045210",
+      "sponsorName": "13045210",
+      "sponsorEmail": "",
+      "sponsorTiandeID": "13045210",
+      "registrationsAllTime": 2,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-27T16:10:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Lucie Babilonová",
+          "email": "luckaapucka@seznam.cz",
+          "registeredAt": "2021-04-23T07:00:00+02:00"
+        },
+        {
+          "name": "Darina Grygová",
+          "email": "darina.grygova@seznam.cz",
+          "registeredAt": "2026-04-27T16:10:00+02:00"
+        }
+      ],
+      "rankLast30d": 46
+    },
+    {
+      "sponsorID": "13958878",
+      "sponsorName": "13958878",
+      "sponsorEmail": "",
+      "sponsorTiandeID": "13958878",
+      "registrationsAllTime": 2,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-10T10:10:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Soňa Ambrožová",
+          "email": "sona@zln.cz",
+          "registeredAt": "2022-05-29T07:00:00+02:00"
+        },
+        {
+          "name": "Martina Totkovičová",
+          "email": "tina.totkovicova@gmail.com",
+          "registeredAt": "2026-04-10T10:10:00+02:00"
+        }
+      ],
+      "rankLast30d": 47
+    },
+    {
+      "sponsorID": "14412631",
+      "sponsorName": "Veronika Holanová",
+      "sponsorEmail": "holanova.veronika@seznam.cz",
+      "sponsorTiandeID": "14412631",
+      "registrationsAllTime": 2,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-23T10:43:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Karolína Nováková",
+          "email": "malamerida@seznam.cz",
+          "registeredAt": "2025-09-16T17:28:00+02:00"
+        },
+        {
+          "name": "Michaela Matoušková",
+          "email": "michaela.zu@seznam.cz",
+          "registeredAt": "2026-04-23T10:43:00+02:00"
+        }
+      ],
+      "rankLast30d": 48
+    },
+    {
+      "sponsorID": "14202339",
+      "sponsorName": "Viera Lili Gondova",
+      "sponsorEmail": "liligondova@gmail.com",
+      "sponsorTiandeID": "14202339",
+      "registrationsAllTime": 2,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-18T13:26:00+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Andrea Andreova",
+          "email": "Andreovaa@centrum.cz",
+          "registeredAt": "2025-08-17T14:56:00+02:00"
+        },
+        {
+          "name": "Jana Vetráková",
+          "email": "janavetrakova38@gmail.com",
+          "registeredAt": "2026-04-18T13:26:00+02:00"
+        }
+      ],
+      "rankLast30d": 49
+    },
+    {
+      "sponsorID": "14047575",
+      "sponsorName": "14047575",
+      "sponsorEmail": "",
+      "sponsorTiandeID": "14047575",
+      "registrationsAllTime": 1,
+      "registrationsLast30d": 1,
+      "lastRegistrationAt": "2026-04-07T14:00:39+02:00",
+      "sampleRegistrants": [
+        {
+          "name": "Eva Jacquemainova",
+          "email": "evajac@email.cz",
+          "registeredAt": "2026-04-07T14:00:39+02:00"
+        }
+      ],
+      "rankLast30d": 50
+    }
+  ]
+}

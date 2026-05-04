@@ -1,0 +1,8 @@
+{
+  "name": "tiande-top-customers-sponsors-report",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "python3 scripts/build_report.py"
+  }
+}
