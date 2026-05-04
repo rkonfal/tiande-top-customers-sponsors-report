@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-05-04T08:45:19.626768+02:00",
+  "generatedAt": "2026-05-04T08:49:51.147555+02:00",
   "assumptions": {
     "topCustomersWindow": {
       "from": "2025-04-29T08:52:44.311965+02:00",
@@ -9,20 +9,6 @@
     "sponsorRegistrationsSource": "WPJ users.dateRegistered + users.data.sponsorID"
   },
   "topCustomers": [
-    {
-      "customerKey": "fallback:maloobchodní prodej",
-      "label": "Maloobchodní prodej",
-      "email": "",
-      "firm": "",
-      "person": "Maloobchodní prodej",
-      "city": "",
-      "ico": "",
-      "orders": 714,
-      "revenueWithVat": 1462299.0,
-      "lastOrderAt": "2026-04-28T18:15:51+02:00",
-      "rank": 1,
-      "averageOrderValue": 2048.04
-    },
     {
       "customerKey": "ico:05551323",
       "label": "FAKAR s.r.o. (Iveta Farmačková)",

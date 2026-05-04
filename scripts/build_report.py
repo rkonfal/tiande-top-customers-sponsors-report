@@ -237,7 +237,11 @@ def main():
     OUT_DATA.mkdir(parents=True, exist_ok=True)
     load_env(ENV_PATH)
     top_customers_payload = json.loads(TOP_CUSTOMERS_PATH.read_text(encoding='utf-8'))
-    top_customers = top_customers_payload['top50'][:50]
+    top_customers = [
+        row for row in top_customers_payload['top50']
+        if (row.get('customerKey') or '') != 'fallback:maloobchodní prodej'
+        and (row.get('label') or '').strip().lower() != 'maloobchodní prodej'
+    ][:50]
     users = fetch_all_users()
     top_sponsors_all_time, top_sponsors_last30 = build_sponsor_rankings(users)
 
