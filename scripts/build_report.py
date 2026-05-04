@@ -14,6 +14,7 @@ ENV_PATH = REPORTING / '.env.local'
 TOP_CUSTOMERS_PATH = REPORTING / 'data/current/top_50_customers_last_year.json'
 OUT_DATA = ROOT / 'data'
 NOW = datetime.now().astimezone()
+LAST365 = NOW - timedelta(days=365)
 LAST30 = NOW - timedelta(days=30)
 
 
@@ -60,7 +61,7 @@ def fetch_all_users():
     '''
     rows = []
     offset = 0
-    limit = 500
+    limit = 1000
     while True:
       data = wpj_query(query, {'offset': offset, 'limit': limit})['users']
       items = data.get('items') or []
@@ -83,7 +84,7 @@ def build_sponsor_rankings(users):
         'sponsorName': '',
         'sponsorEmail': '',
         'sponsorTiandeID': '',
-        'registrationsAllTime': 0,
+        'registrationsLast365d': 0,
         'registrationsLast30d': 0,
         'lastRegistrationAt': None,
         'sampleRegistrants': []
@@ -99,6 +100,8 @@ def build_sponsor_rankings(users):
             registered_at = datetime.fromisoformat(registered_raw)
         except ValueError:
             continue
+        if registered_at < LAST365:
+            continue
 
         sponsor_user = by_tiande_id.get(sponsor_id)
         name = format_user_name(sponsor_user) if sponsor_user else sponsor_id
@@ -109,7 +112,7 @@ def build_sponsor_rankings(users):
         row['sponsorName'] = name
         row['sponsorEmail'] = email
         row['sponsorTiandeID'] = sponsor_id
-        row['registrationsAllTime'] += 1
+        row['registrationsLast365d'] += 1
         if registered_at >= LAST30:
             row['registrationsLast30d'] += 1
         if row['lastRegistrationAt'] is None or registered_at > datetime.fromisoformat(row['lastRegistrationAt']):
@@ -121,16 +124,16 @@ def build_sponsor_rankings(users):
                 'registeredAt': registered_at.isoformat()
             })
 
-    all_time = sorted(agg.values(), key=lambda x: (-x['registrationsAllTime'], -(x['registrationsLast30d']), x['sponsorName']))[:50]
+    top_last365 = sorted(agg.values(), key=lambda x: (-x['registrationsLast365d'], -(x['registrationsLast30d']), x['sponsorName']))[:50]
     recent = [row for row in agg.values() if row['registrationsLast30d'] > 0]
-    recent = sorted(recent, key=lambda x: (-x['registrationsLast30d'], -x['registrationsAllTime'], x['sponsorName']))[:50]
+    recent = sorted(recent, key=lambda x: (-x['registrationsLast30d'], -x['registrationsLast365d'], x['sponsorName']))[:50]
 
-    for idx, row in enumerate(all_time, start=1):
-        row['rankAllTime'] = idx
+    for idx, row in enumerate(top_last365, start=1):
+        row['rankLast365d'] = idx
     for idx, row in enumerate(recent, start=1):
         row['rankLast30d'] = idx
 
-    return all_time, recent
+    return top_last365, recent
 
 
 def format_user_name(user):
@@ -159,12 +162,12 @@ def build_html(payload):
         f"<tr><td>{row['rank']}</td><td>{escape(row['label'])}</td><td>{escape(row['email'])}</td><td>{row['orders']}</td><td>{format_money(row['revenueWithVat'])}</td><td>{escape(row['lastOrderAt'][:10])}</td></tr>"
         for row in payload['topCustomers']
     )
-    sponsor_all_rows = ''.join(
-        f"<tr><td>{row['rankAllTime']}</td><td>{escape(row['sponsorName'])}</td><td>{escape(row['sponsorID'])}</td><td>{escape(row['sponsorEmail'])}</td><td>{row['registrationsAllTime']}</td><td>{row['registrationsLast30d']}</td><td>{escape((row['lastRegistrationAt'] or '')[:10])}</td></tr>"
-        for row in payload['topSponsorsAllTime']
+    sponsor_last365_rows = ''.join(
+        f"<tr><td>{row['rankLast365d']}</td><td>{escape(row['sponsorName'])}</td><td>{escape(row['sponsorID'])}</td><td>{escape(row['sponsorEmail'])}</td><td>{row['registrationsLast365d']}</td><td>{row['registrationsLast30d']}</td><td>{escape((row['lastRegistrationAt'] or '')[:10])}</td></tr>"
+        for row in payload['topSponsorsLast365d']
     )
     sponsor_recent_rows = ''.join(
-        f"<tr><td>{row['rankLast30d']}</td><td>{escape(row['sponsorName'])}</td><td>{escape(row['sponsorID'])}</td><td>{escape(row['sponsorEmail'])}</td><td>{row['registrationsLast30d']}</td><td>{row['registrationsAllTime']}</td><td>{escape((row['lastRegistrationAt'] or '')[:10])}</td></tr>"
+        f"<tr><td>{row['rankLast30d']}</td><td>{escape(row['sponsorName'])}</td><td>{escape(row['sponsorID'])}</td><td>{escape(row['sponsorEmail'])}</td><td>{row['registrationsLast30d']}</td><td>{row['registrationsLast365d']}</td><td>{escape((row['lastRegistrationAt'] or '')[:10])}</td></tr>"
         for row in payload['topSponsorsLast30d']
     )
     return f'''<!doctype html>
@@ -192,10 +195,10 @@ def build_html(payload):
     <div class="card">
       <h1>TOP zákazníci a sponzoři registrací</h1>
       <p>Vygenerováno: {escape(generated)}</p>
-      <p>Report obsahuje TOP 50 zákazníků za posledních 365 dní podle obratu a TOP 50 sponzorů podle počtu registrací navázaných na jejich SPONZOR ID, jak all-time, tak za posledních 30 dní.</p>
+      <p>Report obsahuje TOP 50 zákazníků za posledních 365 dní podle obratu a TOP 50 sponzorů podle počtu registrací navázaných na jejich SPONZOR ID za posledních 365 dní a za posledních 30 dní.</p>
       <div class="grid">
         <div class="metric"><div>TOP zákazníci</div><strong>{len(payload['topCustomers'])}</strong></div>
-        <div class="metric"><div>TOP sponzoři all-time</div><strong>{len(payload['topSponsorsAllTime'])}</strong></div>
+        <div class="metric"><div>TOP sponzoři za 365 dní</div><strong>{len(payload['topSponsorsLast365d'])}</strong></div>
         <div class="metric"><div>TOP sponzoři za 30 dní</div><strong>{len(payload['topSponsorsLast30d'])}</strong></div>
       </div>
     </div>
@@ -207,16 +210,16 @@ def build_html(payload):
       </table>
     </div>
     <div class="card">
-      <h2>TOP 50 sponzorů podle registrací, all-time</h2>
+      <h2>TOP 50 sponzorů podle registrací, posledních 365 dní</h2>
       <table>
-        <thead><tr><th>#</th><th>Sponzor</th><th>SPONZOR ID</th><th>Email</th><th>Registrace all-time</th><th>Registrace 30 dní</th><th>Poslední registrace</th></tr></thead>
-        <tbody>{sponsor_all_rows}</tbody>
+        <thead><tr><th>#</th><th>Sponzor</th><th>SPONZOR ID</th><th>Email</th><th>Registrace 365 dní</th><th>Registrace 30 dní</th><th>Poslední registrace</th></tr></thead>
+        <tbody>{sponsor_last365_rows}</tbody>
       </table>
     </div>
     <div class="card">
       <h2>TOP 50 sponzorů podle nových registrací, posledních 30 dní</h2>
       <table>
-        <thead><tr><th>#</th><th>Sponzor</th><th>SPONZOR ID</th><th>Email</th><th>Registrace 30 dní</th><th>Registrace all-time</th><th>Poslední registrace</th></tr></thead>
+        <thead><tr><th>#</th><th>Sponzor</th><th>SPONZOR ID</th><th>Email</th><th>Registrace 30 dní</th><th>Registrace 365 dní</th><th>Poslední registrace</th></tr></thead>
         <tbody>{sponsor_recent_rows}</tbody>
       </table>
     </div>
@@ -243,26 +246,27 @@ def main():
         and (row.get('label') or '').strip().lower() != 'maloobchodní prodej'
     ][:50]
     users = fetch_all_users()
-    top_sponsors_all_time, top_sponsors_last30 = build_sponsor_rankings(users)
+    top_sponsors_last365, top_sponsors_last30 = build_sponsor_rankings(users)
 
     report_payload = {
         'generatedAt': NOW.isoformat(),
         'assumptions': {
             'topCustomersWindow': top_customers_payload.get('window'),
+            'sponsorRegistrationsWindowDays': 365,
             'sponsorRegistrationsWindowRecentDays': 30,
             'sponsorRegistrationsSource': 'WPJ users.dateRegistered + users.data.sponsorID'
         },
         'topCustomers': top_customers,
-        'topSponsorsAllTime': top_sponsors_all_time,
+        'topSponsorsLast365d': top_sponsors_last365,
         'topSponsorsLast30d': top_sponsors_last30,
     }
 
     (OUT_DATA / 'report.json').write_text(json.dumps(report_payload, ensure_ascii=False, indent=2), encoding='utf-8')
     write_csv(OUT_DATA / 'top_customers_last_365d.csv', top_customers, ['rank', 'label', 'email', 'orders', 'revenueWithVat', 'lastOrderAt'])
-    write_csv(OUT_DATA / 'top_sponsors_all_time.csv', top_sponsors_all_time, ['rankAllTime', 'sponsorName', 'sponsorID', 'sponsorEmail', 'registrationsAllTime', 'registrationsLast30d', 'lastRegistrationAt', 'sampleRegistrants'])
-    write_csv(OUT_DATA / 'top_sponsors_last_30d.csv', top_sponsors_last30, ['rankLast30d', 'sponsorName', 'sponsorID', 'sponsorEmail', 'registrationsLast30d', 'registrationsAllTime', 'lastRegistrationAt', 'sampleRegistrants'])
+    write_csv(OUT_DATA / 'top_sponsors_last_365d.csv', top_sponsors_last365, ['rankLast365d', 'sponsorName', 'sponsorID', 'sponsorEmail', 'registrationsLast365d', 'registrationsLast30d', 'lastRegistrationAt', 'sampleRegistrants'])
+    write_csv(OUT_DATA / 'top_sponsors_last_30d.csv', top_sponsors_last30, ['rankLast30d', 'sponsorName', 'sponsorID', 'sponsorEmail', 'registrationsLast30d', 'registrationsLast365d', 'lastRegistrationAt', 'sampleRegistrants'])
     (ROOT / 'index.html').write_text(build_html(report_payload), encoding='utf-8')
-    print('Built report with', len(top_customers), 'customers,', len(top_sponsors_all_time), 'all-time sponsors and', len(top_sponsors_last30), 'recent sponsors')
+    print('Built report with', len(top_customers), 'customers,', len(top_sponsors_last365), '365d sponsors and', len(top_sponsors_last30), 'recent sponsors')
 
 
 if __name__ == '__main__':
